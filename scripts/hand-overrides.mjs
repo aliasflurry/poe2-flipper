@@ -20,7 +20,7 @@ export const HAND = {
   "Nghe town crier để định hướng; rìa pyramid dẫn tới boss.":
     "Listen to the town crier for direction; the pyramid rim leads to the boss.",
   "Tìm Sacrificial Altar phía trên phải map.":
-    "Find the Sacrificial Altar in the upper-right of the map.",
+    "Find the Sacrificial Altar on the left side of the map.",
   "Đặt Sacrificial Heart → đâm bằng Dagger.":
     "Place the Sacrificial Heart → stab it with the Dagger.",
   "Đi vào The Black Chambers phía trên trái.":
@@ -39,12 +39,6 @@ export const HAND = {
     "Continue into town and speak to Alva (with Rog).",
   "PATCH 0.5: Rog không có chức năng quest ở patch này; việc chọn thuyền/đảo do Makoru xử lý.":
     "PATCH 0.5: Rog has no quest role in this patch; boat/island selection is handled by Makoru.",
-  "Mở chuỗi 13 Ancient Runes qua Remnants.":
-    "Start the 13 Ancient Runes chain via Remnants.",
-  "Farrow Act 4 mở chuỗi 13 Ancient Runes thông qua Remnants. Quest chỉ hoàn thành về sau tại Plunder's Point / Deserted Post.":
-    "Act 4 Farrow starts the 13 Ancient Runes chain via Remnants. The quest only finishes later at Plunder's Point / Deserted Post.",
-  "RUNEFORGING: Act 4 không có Runestone; thay vào đó thu đủ 4 Torn Map Pieces. Đây là bậc Ancient Runes sau Act 1 Armour → Act 2 Runic Inscriptions → Act 3 Unique Runeforging.":
-    "RUNEFORGING: Act 4 has no Runestone — collect all 4 Torn Map Pieces instead. This is the Ancient Runes tier after Act 1 Armour → Act 2 Runic Inscriptions → Act 3 Unique Runeforging.",
   "Nói Makoru trên tàu, chọn điểm đến.":
     "Speak to Makoru on the ship and choose a destination.",
   "(Tùy chọn) Petrified Pirate ở bờ biển.":
@@ -89,14 +83,6 @@ export const HAND = {
     "Return to town → Dannig → take Verisium Spikes.",
   "Omniphobia là nguồn +2 Skill Points; Blind Beast ở Isle of Kin giờ chỉ rơi Greater Blank Rune.":
     "Omniphobia is the +2 Skill Points source; Blind Beast on Isle of Kin now only drops a Greater Blank Rune.",
-  "GATING: chỉ vào được Plunder's Point sau khi đã turn-in đủ 4 Torn Map Pieces tại Kingsmarch.":
-    "GATING: Plunder's Point only opens after turning in all 4 Torn Map Pieces in Kingsmarch.",
-  "KHÔNG ĐƯỢC BỎ: đây là nhánh Runekeeper mở Deserted Post → gọi Farrow → Runesmithing of Knowledge → mở 13 Ancient Runes.":
-    "DO NOT SKIP: this is the Runekeeper branch that opens Deserted Post → summon Farrow → Runesmithing of Knowledge → unlock 13 Ancient Runes.",
-  "Chỉ vào được sau khi giao đủ 4 Torn Map Pieces ở Kingsmarch.":
-    "Only accessible after turning in all 4 Torn Map Pieces in Kingsmarch.",
-  "Đây là nhánh Runekeeper bắt buộc để mở 13 Ancient Runes; đừng bỏ qua.":
-    "This is the required Runekeeper branch to unlock 13 Ancient Runes — do not skip it.",
   "Missionari Lorandis → đi theo → phá shield.":
     "Missionari Lorandis → follow him → break the shield.",
   "MẸO BOSS: dụ Torvian ném đá vào 2 priest phía trên để phá thế trận và mở fight.":
@@ -203,8 +189,8 @@ export const HAND = {
     "Fate of the Vaal: 6 Vaal Beacons are spread across Mount Kriar zones; complete them to power the Temple.",
   "Sau khi hoàn thành cả 3 Interludes, nói The Hooded One tại Kingsmarch.":
     "After completing all 3 Interludes, speak to The Hooded One in Kingsmarch.",
-  "Đi Oriath → nói Farrow → The Hooded One → Doryani.":
-    "Go to Oriath → speak to Farrow → The Hooded One → Doryani.",
+  "Đi Oriath → nói chuyện với The Hooded One → Doryani.":
+    "Go to Oriath → speak to The Hooded One → Doryani.",
   "Mở Endgame Atlas / Maps → bắt đầu map đầu tiên (Lv58–60).":
     "Open the Endgame Atlas / Maps → start your first map (Lv58–60).",
 };

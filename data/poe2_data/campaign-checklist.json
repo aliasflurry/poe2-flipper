@@ -59,20 +59,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Speak to Farrow to start the quest The Runeseeker.",
-              "note": "Patch 0.5: starts the Runeseeker chain; end of Act 1 unlocks the Verisium Anvil."
-            },
-            {
-              "id": "s1",
-              "text": "Farrow is the league's new NPC. Meeting Farrow here only starts The Runeseeker. The quest chain continues through 3 Runestone → Lost Catacombs → return to Clearfell; end of the Act 1 chain unlocks Verisium Anvil. Runeforging allows you to use Verisium to add Runic Ward - a regenerating defense layer that recovers after taking no damage.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
-              "id": "s2",
-              "text": "Runeforging Route: Act 1 opens Armour Runeforging → Act 2 Runic Inscriptions → Act 3 Unique Runeforging → Act 4 Ancient Runes.",
-              "kind": "note",
-              "noteStyle": "system"
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s3",
@@ -280,13 +267,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Runeseeker: take Runestone 1/3 in the main path."
-            },
-            {
-              "id": "s1",
-              "text": "Runeseeker - Runestone 1/3: The first stone is on the main path in Grim Tangle, so it is hard to miss if you follow the campaign route.",
-              "kind": "note",
-              "noteStyle": "system"
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s2",
@@ -400,23 +381,11 @@
             },
             {
               "id": "s2",
-              "text": "Farrow → take Runestone 2/3."
-            },
-            {
-              "id": "s3",
-              "text": "Runeseeker - Runestone 2/3 is located in Hunting Grounds. Farrow comes first; Delwyn is usually a little deeper in the area.",
-              "kind": "note",
-              "noteStyle": "system"
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s4",
               "text": "Speak to Delwyn."
-            },
-            {
-              "id": "s5",
-              "text": "Delwyn is a little deeper than Farrow. If you haven't met Delwyn yet, keep diving into the Hunting Grounds.",
-              "kind": "note",
-              "noteStyle": "tip"
             },
             {
               "id": "s6",
@@ -527,13 +496,8 @@
             },
             {
               "id": "s2",
-              "text": "Runeseeker: take Runestone 3/3 in the fields."
-            },
-            {
-              "id": "s3",
-              "text": "Runeseeker - Runestone 3/3: after collecting all 3, return to The Grelwood and summon Farrow at Tree of Souls → enter Lost Catacombs → take Liquid Verisium at the end → return to Clearfell to unlock the Verisium Anvil.",
-              "kind": "note",
-              "noteStyle": "system"
+              "text": "Complete the League mechanic.",
+              "note": "Unlocks the Verisium Anvil."
             },
             {
               "id": "s4",
@@ -756,18 +720,6 @@
             {
               "id": "s0",
               "text": "Speak to Hooded One + Sekhema Asala (2 times)."
-            },
-            {
-              "id": "s1",
-              "text": "PATCH 0.5 - Runes of Aldur: Farrow has appeared since Act 1. There are no Runic Alloy quests left in Caravan. Each zone has Ezomyte Remnant; some zones have Runestone to call Farrow and open a new formula.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
-              "id": "s2",
-              "text": "RUNEFORGING: each Act open 1 tier - Act 1 Armour Runeforging → Act 2 Runic Inscriptions → Act 3 Unique Runeforging → Act 4 Ancient Runes.",
-              "kind": "note",
-              "noteStyle": "system"
             },
             {
               "id": "s3",
@@ -995,15 +947,10 @@
           "name": "The Bone Pits",
           "objectives": [
             {
-              "id": "s0",
-              "text": "RUNESTONE: Runestone interaction here will call Farrow and open more recipes.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s1",
-              "text": "Runestone Patch 0.5: interact to summon Farrow and open new recipes.",
-              "optional": true
+              "text": "Complete the League mechanic.",
+              "optional": true,
+              "note": "Unlocks new recipes."
             },
             {
               "id": "s2",
@@ -1063,15 +1010,10 @@
           "name": "Keth",
           "objectives": [
             {
-              "id": "s0",
-              "text": "RUNESTONE: interact with Runestone in Keth to call Farrow and open the recipe.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s1",
-              "text": "Runestone Patch 0.5: summon Farrow and open a new recipe.",
-              "optional": true
+              "text": "Complete the League mechanic.",
+              "optional": true,
+              "note": "Unlocks a new recipe."
             },
             {
               "id": "s2",
@@ -1248,14 +1190,9 @@
           "name": "Deshar",
           "objectives": [
             {
-              "id": "s0",
-              "text": "PATCH 0.5 - Act 2 RUNIC VAULT: interact with Runestone to call Farrow to → caravan to Skull of the Titan (Runeseeker) to → find the cave entrance to Runic Vault to → call Farrow to → open Runic Inscriptions.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s1",
-              "text": "Runic Vault Act 2 sequence: Runestone interaction → summons Farrow; caravan to Skull of the Titan → into Runic Vault → summons Farrow to open Runic Inscriptions."
+              "text": "Complete the League mechanic.",
+              "note": "Unlocks Runic Inscriptions."
             },
             {
               "id": "s2",
@@ -1270,7 +1207,7 @@
             },
             {
               "id": "s3",
-              "text": "Take Letter from Lihl Lima → giao Shambrin in town."
+              "text": "Take Letter from Lihl Lima → turn in to Shambrin in town."
             },
             {
               "id": "s4",
@@ -1375,12 +1312,6 @@
           "id": "act2_z20",
           "name": "Trial of the Sekhemas",
           "objectives": [
-            {
-              "id": "s0",
-              "text": "PATCH 0.5 QoL: Reforging Bench is located at the Trial door; Max Runic Ward is added to Starting Honour.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
             {
               "id": "s1",
               "text": "Made at about Lv28; when manually selecting Djinn Barya Lv28 from Deshar, do not use the default Barya Lv22."
@@ -1600,18 +1531,6 @@
               "noteStyle": "system"
             },
             {
-              "id": "s1",
-              "text": "RUNES OF ALDUR: Act 3 has 3 Runestone - Jungle Ruins, Venom Crypts, Azak Bog. Grab all 3 and shoot Infested Barrens → Mystic Refuge → clear and say Farrow to open Unique Verisium Runeforging.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
-              "id": "s2",
-              "text": "Unique RUNEFORGING: unique Lv55 or less is increased base damage/defense or Runic Ward without trade-off base stat; the best value is usually on Kalguuran uniques.",
-              "kind": "note",
-              "noteStyle": "info"
-            },
-            {
               "id": "s3",
               "text": "FATE OF THE VAAL: Jungle Ruins has the first Vaal Beacon (1/6). Clear pack around beacon to activate crystal.",
               "kind": "note",
@@ -1619,11 +1538,11 @@
             },
             {
               "id": "s4",
-              "text": "Speak to Farrow at the top of the → Runes of Aldur /Runeseeker zone."
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s5",
-              "text": "Patch 0.5: this is Runestone 1/3; enough 3 Runestones unlocks Unique Verisium Runeforging."
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s6",
@@ -1660,7 +1579,7 @@
             },
             {
               "id": "s11",
-              "text": "Activate Jungle Ruins Runestone.",
+              "text": "Complete the League mechanic.",
               "optional": true
             },
             {
@@ -1696,14 +1615,8 @@
               "text": "Find corpse → and take Orok Poison → to safe zone A Reprieve."
             },
             {
-              "id": "s4",
-              "text": "PATCH 0.5: activates Venom Crypts Runestone if encountered - this is 1 of 3 Runestone of Act 3.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s5",
-              "text": "Activate Venom Crypts Runestone - Runestone 2/3.",
+              "text": "Complete the League mechanic.",
               "optional": true
             },
             {
@@ -1799,7 +1712,7 @@
             },
             {
               "id": "s4",
-              "text": "League mechanic.",
+              "text": "Complete the League mechanic.",
               "optional": true,
               "rewards": [
                 {
@@ -2027,12 +1940,6 @@
               "note": "Unidentified Rare Belt."
             },
             {
-              "id": "s7",
-              "text": "Servi only appears at the entrance; inside Azak Bog is Farrow holding Runestone.",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
               "id": "s8",
               "text": "Go side entrance to Azak Bog."
             }
@@ -2043,20 +1950,8 @@
           "name": "Azak Bog",
           "objectives": [
             {
-              "id": "s0",
-              "text": "PATCH 0.5 ROUTING: Azak Bog is the side zone from Matlan Waterways, no longer traveling from Drowned City. This is the 3rd Runestone of Act 3.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
-              "id": "s1",
-              "text": "After having enough 3 Runestone, spin Infested Barrens → Mystic Refuge → clear → say Farrow to open Unique Verisium Runeforging.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s2",
-              "text": "Speak to Farrow at the beginning of the zone."
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s3",
@@ -2094,12 +1989,13 @@
             },
             {
               "id": "s6",
-              "text": "Activate Azak Bog Runestone - Runestone 3/3.",
+              "text": "Complete the League mechanic.",
               "optional": true
             },
             {
               "id": "s7",
-              "text": "All 3 Runestones: go back to Infested Barrens → Mystic Refuge → clear → say Farrow to open Unique Verisium Runeforging."
+              "text": "Complete the League mechanic.",
+              "note": "Unlocks Unique Verisium Runeforging."
             },
             {
               "id": "s8",
@@ -2259,7 +2155,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "LAYOUT: each floor is a triangle; the far corner has about a 50% chance of being the correct line - it should be checked first.",
+              "text": "Look for cracks in the ground near the Sun in the center. The entrance to the next area should be in the direction the cracks point.",
               "kind": "note",
               "noteStyle": "tip"
             },
@@ -2269,7 +2165,7 @@
             },
             {
               "id": "s2",
-              "text": "Each triangular floor; check the distal corner first priority.",
+              "text": "Follow the cracks toward the next area.",
               "optional": true
             },
             {
@@ -2361,7 +2257,7 @@
             },
             {
               "id": "s2",
-              "text": "Find the Sacrificial Altar in the upper-right of the map."
+              "text": "Find the Sacrificial Altar on the left side of the map."
             },
             {
               "id": "s3",
@@ -2376,7 +2272,7 @@
             },
             {
               "id": "s4",
-              "text": "League mech / Crag Tooth.",
+              "text": "Complete the League mechanic.",
               "optional": true,
               "note": "Vaal Orb."
             },
@@ -2462,20 +2358,7 @@
             },
             {
               "id": "s4",
-              "text": "Speak to Farrow → receive Quest 4.",
-              "note": "Start the 13 Ancient Runes chain via Remnants."
-            },
-            {
-              "id": "s5",
-              "text": "Act 4 Farrow starts the 13 Ancient Runes chain via Remnants. The quest only finishes later at Plunder's Point / Deserted Post.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
-              "id": "s6",
-              "text": "RUNEFORGING: Act 4 has no Runestone - collect all 4 Torn Map Pieces instead. This is the Ancient Runes tier after Act 1 Armour → Act 2 Runic Inscriptions → Act 3 Unique Runeforging.",
-              "kind": "note",
-              "noteStyle": "system"
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s7",
@@ -2490,7 +2373,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Petrified Pirate on the shoreline.",
+              "text": "Complete the League mechanic.",
               "optional": true,
               "note": "Torn Map Piece (1/4)."
             },
@@ -2568,7 +2451,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Corpse Nest / Impaled Karui.",
+              "text": "Complete the League mechanic.",
               "optional": true,
               "note": "Torn Map Piece (1/4)."
             },
@@ -2630,7 +2513,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Flayed Sailor near the shore.",
+              "text": "Complete the League mechanic.",
               "optional": true,
               "note": "Torn Map Piece (1/4)."
             },
@@ -2787,7 +2670,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Dead Man's Chest / Smuggler's Stash.",
+              "text": "Complete the League mechanic.",
               "optional": true,
               "note": "Torn Map Piece (1/4)."
             },
@@ -2876,28 +2759,16 @@
           "name": "Plunder's Point",
           "objectives": [
             {
-              "id": "s0",
-              "text": "GATING: Plunder's Point only opens after turning in all 4 Torn Map Pieces in Kingsmarch.",
-              "kind": "note",
-              "noteStyle": "warning"
-            },
-            {
-              "id": "s1",
-              "text": "DO NOT SKIP: this is the Runekeeper branch that opens Deserted Post → summon Farrow → Runesmithing of Knowledge → unlock 13 Ancient Runes.",
-              "kind": "note",
-              "noteStyle": "warning"
-            },
-            {
               "id": "s2",
-              "text": "Only accessible after turning in all 4 Torn Map Pieces in Kingsmarch."
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s3",
-              "text": "This is the required Runekeeper branch to unlock 13 Ancient Runes - do not skip it."
+              "text": "Complete the League mechanic."
             },
             {
               "id": "s4",
-              "text": "Turn in 4 maps for Makoru → sail → Dannig → Expedition → Deserted Post → summon Farrow.",
+              "text": "Complete the League mechanic.",
               "note": "Open Runesmithing of Knowledge / 13 Ancient Runes."
             }
           ]
@@ -3322,7 +3193,11 @@
             },
             {
               "id": "s15",
-              "text": "Go to Oriath → speak to Farrow → The Hooded One → Doryani."
+              "text": "Complete the League mechanic."
+            },
+            {
+              "id": "s17",
+              "text": "Go to Oriath → speak to The Hooded One → Doryani."
             },
             {
               "id": "s16",

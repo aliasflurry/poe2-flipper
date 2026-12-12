@@ -31,14 +31,7 @@
       "act1_z2": {
         "objectives": {
           "s0": {
-            "text": "Nói chuyện với Farrow để bắt đầu quest The Runeseeker.",
-            "note": "Patch 0.5 bắt đầu chuỗi The Runeseeker. Cuối Act 1 sẽ mở khóa Verisium Anvil."
-          },
-          "s1": {
-            "text": "Farrow là NPC mới của League. Gặp Farrow ở đây để bắt đầu The Runeseeker. Sau đó thu thập 3 Runestone, vào Lost Catacombs rồi quay lại Clearfell. Hoàn thành chuỗi ở cuối Act 1 để mở khóa Verisium Anvil. Runeforging cho phép dùng Verisium để thêm Runic Ward, một lớp phòng thủ tự hồi sau khi không nhận sát thương trong một thời gian."
-          },
-          "s2": {
-            "text": "Lộ trình Runeforging: Act 1 mở Armour Runeforging → Act 2 Runic Inscriptions → Act 3 Unique Runeforging → Act 4 Ancient Runes."
+            "text": "Hoàn thành cơ chế League."
           },
           "s3": {
             "text": "Hạ Beira of the Rotten Pack ở phía bắc.",
@@ -147,10 +140,7 @@
       "act1_z8": {
         "objectives": {
           "s0": {
-            "text": "Runeseeker: lấy Runestone 1/3 trong tiến trình chính."
-          },
-          "s1": {
-            "text": "The Runeseeker – Runestone 1/3 nằm ngay trên đường chính ở Grim Tangle."
+            "text": "Hoàn thành cơ chế League."
           },
           "s2": {
             "text": "Hạ Ervig, the Rotted Druid.",
@@ -208,16 +198,10 @@
             "text": "REVIVAL: The Hooded One hồi sinh khi bạn quay lại town. Từ lúc này chức năng Identify đã có thể sử dụng."
           },
           "s2": {
-            "text": "Farrow → lấy Runestone 2/3."
-          },
-          "s3": {
-            "text": "Runeseeker — Runestone 2/3 nằm ở Hunting Grounds. Farrow xuất hiện trước; Delwyn thường nằm sâu hơn một chút trong khu vực."
+            "text": "Hoàn thành cơ chế League."
           },
           "s4": {
             "text": "Nói chuyện với Delwyn."
-          },
-          "s5": {
-            "text": "Delwyn nằm sâu hơn Farrow một chút. Nếu chưa gặp Delwyn, cứ tiếp tục đi sâu vào Hunting Grounds."
           },
           "s6": {
             "text": "Đánh bại The Crowbell",
@@ -275,10 +259,8 @@
             "text": "Đem Una's Lute về cho Una để nhận thưởng."
           },
           "s2": {
-            "text": "Runeseeker: lấy Runestone 3/3 trong cánh đồng."
-          },
-          "s3": {
-            "text": "The Runeseeker – Runestone 3/3. Thu thập đủ 3 Runestone rồi quay lại The Grelwood, triệu hồi Farrow tại Tree of Souls → vào Lost Catacombs → lấy Liquid Verisium ở cuối khu vực → về Clearfell để mở khóa Verisium Anvil."
+            "text": "Hoàn thành cơ chế League.",
+            "note": "Mở khóa Verisium Anvil."
           },
           "s4": {
             "text": "Có chó Rare trong vòng tròn trên cánh đồng.",
@@ -405,12 +387,6 @@
         "objectives": {
           "s0": {
             "text": "Nói chuyện với Hooded One + Sekhema Asala (2 lần)."
-          },
-          "s1": {
-            "text": "PATCH 0.5 — Runes of Aldur: Farrow đã xuất hiện từ Act 1. Ở Caravan không còn quest Runic Alloy. Mỗi zone có Ezomyte Remnant; một số zone có Runestone để gọi Farrow và mở công thức mới."
-          },
-          "s2": {
-            "text": "RUNEFORGING: mỗi Act mở 1 tầng — Act 1 Armour Runeforging → Act 2 Runic Inscriptions → Act 3 Unique Runeforging → Act 4 Ancient Runes."
           },
           "s3": {
             "text": "Dùng Desert Map → tới Halani Gates."
@@ -545,11 +521,9 @@
       },
       "act2_z9": {
         "objectives": {
-          "s0": {
-            "text": "RUNESTONE: tương tác Runestone ở đây sẽ gọi Farrow và mở thêm recipe."
-          },
           "s1": {
-            "text": "Runestone Patch 0.5: tương tác để triệu hồi Farrow và mở recipe mới."
+            "text": "Hoàn thành cơ chế League.",
+            "note": "Mở khóa công thức mới."
           },
           "s2": {
             "text": "Loot Effigy tại checkpoint."
@@ -587,11 +561,9 @@
       },
       "act2_z11": {
         "objectives": {
-          "s0": {
-            "text": "RUNESTONE: tương tác Runestone ở Keth để gọi Farrow và mở recipe."
-          },
           "s1": {
-            "text": "Runestone Patch 0.5: triệu hồi Farrow và mở recipe mới."
+            "text": "Hoàn thành cơ chế League.",
+            "note": "Mở khóa một công thức mới."
           },
           "s2": {
             "text": "Giết snake tới khi rơi Kabala Clan Relic."
@@ -693,11 +665,9 @@
       },
       "act2_z17": {
         "objectives": {
-          "s0": {
-            "text": "PATCH 0.5 — ACT 2 RUNIC VAULT: tương tác Runestone để gọi Farrow → đi caravan tới Skull of the Titan (Runeseeker) → tìm cửa hang vào Runic Vault → gọi Farrow → mở Runic Inscriptions."
-          },
           "s1": {
-            "text": "Chuỗi Runic Vault Act 2: tương tác Runestone → triệu hồi Farrow; đi caravan tới Skull of the Titan → vào Runic Vault → triệu hồi Farrow để mở Runic Inscriptions."
+            "text": "Hoàn thành cơ chế League.",
+            "note": "Mở khóa Runic Inscriptions."
           },
           "s2": {
             "text": "Tìm Fallen Dekhara gần tower.",
@@ -758,9 +728,6 @@
       },
       "act2_z20": {
         "objectives": {
-          "s0": {
-            "text": "PATCH 0.5 QoL: Reforging Bench nằm ngay cửa Trial; Max Runic Ward được cộng vào Starting Honour."
-          },
           "s1": {
             "text": "Làm ở khoảng Lv28; khi vào chọn thủ công Djinn Barya Lv28 lấy từ Deshar, không dùng Barya Lv22 mặc định."
           },
@@ -883,20 +850,14 @@
           "s0": {
             "text": "PATCH 0.5 PATHING: các explorer camp giờ chỉ hướng tới khu kế tiếp và destination được hiện trên minimap; giảm rất nhiều thời gian mò đường."
           },
-          "s1": {
-            "text": "RUNES OF ALDUR: Act 3 có 3 Runestone — Jungle Ruins, Venom Crypts, Azak Bog. Lấy đủ 3 rồi quay Infested Barrens → Mystic Refuge → clear và nói Farrow để mở Unique Verisium Runeforging."
-          },
-          "s2": {
-            "text": "UNIQUE RUNEFORGING: unique Lv55 trở xuống được tăng base damage/defence hoặc Runic Ward mà không chịu trade-off base stat; giá trị tốt nhất thường trên Kalguuran uniques."
-          },
           "s3": {
             "text": "FATE OF THE VAAL: Jungle Ruins có Vaal Beacon đầu tiên (1/6). Clear pack quanh beacon để kích hoạt crystal."
           },
           "s4": {
-            "text": "Nói chuyện với Farrow ở đầu zone → Runes of Aldur / Runeseeker."
+            "text": "Hoàn thành cơ chế League."
           },
           "s5": {
-            "text": "Patch 0.5. Đây là Runestone 1/3. Thu thập đủ 3 Runestone để mở khóa Unique Verisium Runeforging."
+            "text": "Hoàn thành cơ chế League."
           },
           "s6": {
             "text": "Fate of the Vaal: hoàn thành Vaal Beacon 1/6."
@@ -916,7 +877,7 @@
             "note": "Chắc chắn nhận được Rare Gloves."
           },
           "s11": {
-            "text": "Kích hoạt Jungle Ruins Runestone."
+            "text": "Hoàn thành cơ chế League."
           },
           "s12": {
             "text": "Tìm Waypoint gần Venom Crypts → vào The Venom Crypts."
@@ -938,11 +899,8 @@
           "s3": {
             "text": "Tìm corpse → lấy Orok Poison → tới safe zone A Reprieve."
           },
-          "s4": {
-            "text": "PATCH 0.5: kích hoạt Venom Crypts Runestone nếu gặp — đây là 1 trong 3 Runestone của Act 3."
-          },
           "s5": {
-            "text": "Kích hoạt Venom Crypts Runestone – Runestone 2/3."
+            "text": "Hoàn thành cơ chế League."
           },
           "s6": {
             "text": "Teleport  về town."
@@ -1003,7 +961,7 @@
             "note": "Magic Amulet."
           },
           "s4": {
-            "text": "Cơ chế của League.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Skill Gem Lv9."
           },
           "s5": {
@@ -1130,9 +1088,6 @@
             "text": "Ravaged Corpse nằm trên đường vào Azak Bog → triệu hồi Servi.",
             "note": "Rare Belt chưa Identify."
           },
-          "s7": {
-            "text": "Servi chỉ xuất hiện ở entrance; bên trong Azak Bog là Farrow giữ Runestone."
-          },
           "s8": {
             "text": "Đi side entrance vào Azak Bog."
           }
@@ -1140,14 +1095,8 @@
       },
       "act3_z12": {
         "objectives": {
-          "s0": {
-            "text": "PATCH 0.5 ROUTING: Azak Bog là side zone từ Matlan Waterways, không còn đi từ Drowned City. Đây là Runestone thứ 3 của Act 3."
-          },
-          "s1": {
-            "text": "Sau khi có đủ 3 Runestone, quay Infested Barrens → Mystic Refuge → clear → nói Farrow để mở Unique Verisium Runeforging."
-          },
           "s2": {
-            "text": "Nói chuyện Farrow ở đầu zone."
+            "text": "Hoàn thành cơ chế League."
           },
           "s3": {
             "text": "Ritual tại Flameskin / Ignagduk's Harvest.",
@@ -1161,10 +1110,11 @@
             "note": "+30 Spirit + Uncut Spirit Gem Lv10."
           },
           "s6": {
-            "text": "Kích hoạt Azak Bog Runestone – Runestone 3/3."
+            "text": "Hoàn thành cơ chế League."
           },
           "s7": {
-            "text": "Đủ 3 Runestones: quay lại Infested Barrens → Mystic Refuge → clear → nói Farrow để mở Unique Verisium Runeforging."
+            "text": "Hoàn thành cơ chế League.",
+            "note": "Mở khóa Unique Verisium Runeforging."
           },
           "s8": {
             "text": "Trả Ignagduk's Ghastly Spear cho Servi ở town.",
@@ -1247,13 +1197,13 @@
       "act3_z16": {
         "objectives": {
           "s0": {
-            "text": "LAYOUT: mỗi tầng là tam giác; góc xa có khoảng 50% khả năng là đường đúng — nên kiểm tra trước."
+            "text": "Tìm các vết nứt trên mặt đất gần Mặt Trời ở giữa khu vực. Lối vào khu tiếp theo thường nằm theo hướng các vết nứt chỉ."
           },
           "s1": {
             "text": "Xuống dưới nói Alva → qua cánh cửa phía sau vào Temple of Kopec."
           },
           "s2": {
-            "text": "Mỗi tầng hình tam giác; ưu tiên kiểm tra góc xa trước."
+            "text": "Đi theo hướng các vết nứt để đến khu tiếp theo."
           },
           "s3": {
             "text": "Hạ Ketzuli, High Priest of the Sun ở tầng trên."
@@ -1309,14 +1259,14 @@
             "text": "Nghe town crier để định hướng; rìa pyramid dẫn tới boss."
           },
           "s2": {
-            "text": "Tìm Sacrificial Altar phía trên phải map."
+            "text": "Tìm Sacrificial Altar ở bên trái bản đồ."
           },
           "s3": {
             "text": "Đặt Sacrificial Heart → đâm bằng Dagger.",
             "note": "+2 Weapon Set Skill Points."
           },
           "s4": {
-            "text": "Cơ chế League / Crag Tooth.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Vaal Orb."
           },
           "s5": {
@@ -1373,14 +1323,7 @@
             "text": "PATCH 0.5: Rog không có chức năng quest ở patch này; việc chọn thuyền/đảo do Makoru xử lý."
           },
           "s4": {
-            "text": "Nói Farrow → nhận Quest 4.",
-            "note": "Mở chuỗi 13 Ancient Runes qua Remnants."
-          },
-          "s5": {
-            "text": "Farrow Act 4 mở chuỗi 13 Ancient Runes thông qua Remnants. Quest chỉ hoàn thành về sau tại Plunder's Point / Deserted Post."
-          },
-          "s6": {
-            "text": "RUNEFORGING: Act 4 không có Runestone; thay vào đó thu đủ 4 Torn Map Pieces. Đây là bậc Ancient Runes sau Act 1 Armour → Act 2 Runic Inscriptions → Act 3 Unique Runeforging."
+            "text": "Hoàn thành cơ chế League."
           },
           "s7": {
             "text": "Nói Makoru trên tàu, chọn điểm đến."
@@ -1390,7 +1333,7 @@
       "act4_z1": {
         "objectives": {
           "s0": {
-            "text": "Petrified Pirate nằm ở bờ biển.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Torn Map Piece (1/4)."
           },
           "s1": {
@@ -1436,7 +1379,7 @@
       "act4_z4": {
         "objectives": {
           "s0": {
-            "text": "Corpse Nest / Impaled Karui.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Torn Map Piece (1/4)."
           },
           "s1": {
@@ -1478,7 +1421,7 @@
       "act4_z7": {
         "objectives": {
           "s0": {
-            "text": "Flayed Sailor nằm gần bờ biển.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Torn Map Piece (1/4)."
           },
           "s1": {
@@ -1571,7 +1514,7 @@
       "act4_z12": {
         "objectives": {
           "s0": {
-            "text": "Dead Man's Chest / Smuggler's Stash.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Torn Map Piece (1/4)."
           },
           "s1": {
@@ -1622,20 +1565,14 @@
       },
       "act4_z14": {
         "objectives": {
-          "s0": {
-            "text": "GATING: chỉ vào được Plunder's Point sau khi đã turn-in đủ 4 Torn Map Pieces tại Kingsmarch."
-          },
-          "s1": {
-            "text": "KHÔNG ĐƯỢC BỎ: đây là nhánh Runekeeper mở Deserted Post → gọi Farrow → Runesmithing of Knowledge → mở 13 Ancient Runes."
-          },
           "s2": {
-            "text": "Chỉ vào được sau khi giao đủ 4 Torn Map Pieces ở Kingsmarch."
+            "text": "Hoàn thành cơ chế League."
           },
           "s3": {
-            "text": "Đây là nhánh Runekeeper bắt buộc để mở 13 Ancient Runes; đừng bỏ qua."
+            "text": "Hoàn thành cơ chế League."
           },
           "s4": {
-            "text": "Nộp 4 mảnh bản đồ cho Makoru → đi thuyền → gặp Dannig → làm Expedition → đến Deserted Post → triệu hồi Farrow.",
+            "text": "Hoàn thành cơ chế League.",
             "note": "Mở Runesmithing of Knowledge / 13 Ancient Runes."
           }
         }
@@ -1883,11 +1820,14 @@
             "note": "+2 Skill Points."
           },
           "s15": {
-            "text": "Đi Oriath → nói Farrow → The Hooded One → Doryani."
+            "text": "Hoàn thành cơ chế League."
           },
           "s16": {
             "text": "Mở Endgame Atlas / Maps → bắt đầu map đầu tiên (Lv58–60).",
             "note": "Bắt đầu Endgame."
+          },
+          "s17": {
+            "text": "Đi Oriath → nói chuyện với The Hooded One → Doryani."
           }
         }
       }
