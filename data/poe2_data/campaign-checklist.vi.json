@@ -55,7 +55,7 @@
             "note": "Mở khóa các nhiệm vụ chiến dịch Conquerors of Wraeclast."
           },
           "s3": {
-            "text": "Hạ Beira of the Rotten Pack ở phía bắc.",
+            "text": "Hạ Beira of the Rotten Pack rồi dùng Head of the Winter Wolf.",
             "note": "+10% Cold Resistance."
           },
           "s4": {
@@ -75,6 +75,9 @@
           },
           "s8": {
             "text": "Đi vào The Grelwood."
+          },
+          "previous-league-loot": {
+            "text": "Orb of Transmutation là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -108,7 +111,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế có lính canh rồi quay lại gặp Varric tại Clearfell Encampment.",
-            "note": "Tiếp tế cho trận Forest Outpost."
+            "note": "Tiếp tế cho trận Forest Outpost. Orb of Transmutation là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -129,7 +132,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 2 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -170,7 +173,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 3 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -212,7 +215,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Regal Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           },
           "conquerors-knights-sword": {
             "text": "Đặt Knight's Sword lên Knight's Grave.",
@@ -232,7 +235,7 @@
             "text": "Nói chuyện với Delwyn."
           },
           "s6": {
-            "text": "Đánh bại The Crowbell",
+            "text": "Hạ The Crowbell rồi dùng Book of Specialisation nhặt được.",
             "note": "+2 Weapon Set Skill Points."
           },
           "s7": {
@@ -250,7 +253,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -266,7 +269,7 @@
             "text": "Đi theo các dải khói từ Big Ritual Altar để tìm altar nhỏ."
           },
           "s3": {
-            "text": "Big Ritual Altar → hạ The King in the Mists.",
+            "text": "Kích hoạt Ritual Altar lớn, hạ The King in the Mists rồi dùng Gembloom Skull.",
             "note": "+30 Spirit + Spirit Gem Lv4 (Persistent Buff)."
           },
           "s4": {
@@ -281,7 +284,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Support Gem là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -302,7 +305,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 4 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -340,7 +343,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Artificer's Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -358,14 +361,14 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 5 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
       "act1_z15": {
         "objectives": {
           "s0": {
-            "text": "Hạ Candlemass ở tầng 1.",
+            "text": "Hạ Candlemass ở tầng đầu tiên rồi dùng Candlemass' Essence.",
             "note": "+20 Maximum Life."
           },
           "s1": {
@@ -382,7 +385,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Orb of Alchemy là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -403,7 +406,7 @@
         "objectives": {
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Amulet là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -411,7 +414,7 @@
         "objectives": {
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Lesser Rune là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           },
           "conquerors-forged-in-blood": {
             "text": "Dùng Blood Basin, hạ Sanguar Acolyte và mang Reforging Hammer về cho Varric.",
@@ -426,7 +429,7 @@
         "objectives": {
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Orb of Augmentation là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       }
@@ -455,7 +458,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -506,7 +509,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Spirit Gem cấp 5 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -530,7 +533,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Support Gem cấp 2 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -565,7 +568,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Artificer's Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -591,7 +594,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -628,7 +631,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Regal Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -655,7 +658,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -686,7 +689,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Gemcutter's Prism là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -705,7 +708,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Orb of Alchemy là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -724,7 +727,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Lesser Jeweller's Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -767,7 +770,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Vật phẩm Unique là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -784,7 +787,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Chance Shard là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -808,7 +811,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Lesser Rune là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -850,7 +853,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Gemcutter's Prism là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -949,7 +952,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Support Gem cấp 3 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -962,7 +965,7 @@
             "text": "Có thể nâng flask Lv30 từ vendor Servi."
           },
           "s2": {
-            "text": "LỰA CHỌN VĨNH VIỄN của Servi, không đổi lại được: +25% Stun Threshold (phổ biến) / +30% Elemental Ailment Threshold / +25% Mana Regeneration."
+            "text": "Bạn có thể xem các phần thưởng chiến dịch và đổi những lựa chọn đủ điều kiện trên màn hình kỹ năng bị động."
           },
           "s3": {
             "text": "Đi Jungle Ruins bằng lối ra phía trên."
@@ -994,7 +997,7 @@
             "text": "Fate of the Vaal: hoàn thành Vaal Beacon 1/6."
           },
           "s7": {
-            "text": "Hạ Mighty Silverfist.",
+            "text": "Hạ Mighty Silverfist rồi dùng Book of Specialisation nhặt được.",
             "note": "+2 Weapon Set Skill Points."
           },
           "s8": {
@@ -1012,7 +1015,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Orb of Alchemy là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1036,7 +1039,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Magic Ring là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1044,10 +1047,11 @@
         "objectives": {
           "s0": {
             "text": "Giao Orok Poison cho Servi.",
-            "note": "Lựa chọn VĨNH VIỄN, không đổi được."
+            "note": "Venom Draught là phần thưởng lâu dài cho nhân vật."
           },
           "s1": {
-            "text": "Chọn một: +25% Stun Threshold / +30% Elemental Ailment Threshold / +25% Mana Regeneration."
+            "text": "Chọn và uống một Venom Draught.",
+            "note": "Chọn tăng 25% Ngưỡng Choáng, tăng 30% Ngưỡng Hiệu Ứng Nguyên Tố hoặc tăng 25% Tốc Độ Hồi Mana."
           },
           "s2": {
             "text": "Đi tới Infested Barrens (hiện tại qua Jungle Ruins)."
@@ -1077,7 +1081,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1108,7 +1112,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 9 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1152,7 +1156,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Artificer's Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1184,7 +1188,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1222,15 +1226,15 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Spirit Gem cấp 10 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
       "act3_z12": {
         "objectives": {
           "s3": {
-            "text": "Ritual tại Flameskin / Ignagduk's Harvest.",
-            "note": "Fire Res + Rarity."
+            "text": "Kích hoạt Flameskin Ritual trước khi đánh Ignagduk.",
+            "note": "Ignagduk's Harvest là hiệu ứng tạm thời."
           },
           "s4": {
             "text": "Boss arena luôn ở góc trên-phải; hướng xoay tùy entrance. Có thể reset và farm magic packs quanh fire shrine để lấy XP."
@@ -1247,7 +1251,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Rune là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1277,7 +1281,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Support Gem cấp 3 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1300,7 +1304,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Vật phẩm Unique là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1324,7 +1328,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Vaal Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1350,7 +1354,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Spirit Gem cấp 11 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1388,7 +1392,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Jewel ngẫu nhiên (có thể là Time-Lost Jewel) là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1412,7 +1416,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 11 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1429,7 +1433,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Vaal Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1515,7 +1519,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Artificer's Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1535,7 +1539,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Magic Charm là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1569,7 +1573,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Support Gem cấp 4 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1591,7 +1595,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1608,7 +1612,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Rune là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1638,7 +1642,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Gemcutter's Prism là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1662,7 +1666,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Support Gem cấp 4 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1690,7 +1694,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Chaos Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1747,7 +1751,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Exalted Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1779,7 +1783,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Orb of Alchemy là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1819,7 +1823,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Skill Gem cấp 12 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1837,7 +1841,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Rare Amulet là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1856,7 +1860,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Greater Jeweller's Orb là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       },
@@ -1875,7 +1879,7 @@
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+            "note": "Tiếp tế cho các nhiệm vụ của Varric. Uncut Spirit Gem cấp 12 là phần thưởng hoàn thành lần đầu trong 0.5.5 (chưa xác nhận ở 1.0)."
           }
         }
       }
@@ -1905,30 +1909,11 @@
           },
           "restoring-the-supply": {
             "text": "Hỏi Elwynian về giếng để bắt đầu Restoring the Supply."
-          },
-          "conquerors-enslavement-quarry": {
-            "text": "Hoàn thành Enslavement Quarry cùng Varric.",
-            "note": "Dùng Quarry Key để mở kho báu."
-          },
-          "conquerors-twilight-watchtower": {
-            "text": "Hoàn thành Twilight Watchtower cùng Varric.",
-            "note": "Dùng Watchtower Key để mở kho báu."
-          },
-          "conquerors-garrisoned-estate": {
-            "text": "Hoàn thành Garrisoned Estate cùng Varric.",
-            "note": "Dùng Estate Key để mở kho báu."
-          },
-          "conquerors-heretical-temple": {
-            "text": "Hoàn thành Heretical Temple cùng Varric.",
-            "note": "Dùng Temple Key để mở kho báu. Tính vào thử thách The General."
           }
         }
       },
       "act5_z2": {
         "objectives": {
-          "ursea": {
-            "text": "Hạ Ursea, Matron of the Slumborn."
-          },
           "enter-cisterns": {
             "text": "Tìm lối vào The Cisterns."
           },
@@ -1972,7 +1957,8 @@
       "act5_z5": {
         "objectives": {
           "thrax": {
-            "text": "Hạ Thrax, Cyclops of Trarthus rồi nhặt Veronica."
+            "text": "Hạ Thrax, Cyclops of Trarthus rồi nhặt Veronica.",
+            "note": "Cần làm để nhận điểm bị động từ Dear Veronica."
           },
           "veronica-hand-in": {
             "text": "Mang Veronica về cho Cedrus và Elwynian tại The Hideaway rồi dùng Book of Specialisation."
@@ -1985,9 +1971,6 @@
       },
       "act5_z6": {
         "objectives": {
-          "phanos": {
-            "text": "Hạ Phanos, Last Disciple of Auria trong ngôi đền bỏ hoang."
-          },
           "temple-of-innocence": {
             "text": "Tìm Temple of Innocence, triệu hồi Cedrus và The Hooded One rồi nói chuyện với Innocence."
           },
@@ -2014,7 +1997,8 @@
       "act5_z10": {
         "objectives": {
           "heart-of-the-blight": {
-            "text": "Triệu hồi Elwynian, phá Heart of the Blight rồi hạ Blighted Revulsion."
+            "text": "Triệu hồi Elwynian, phá Heart of the Blight rồi hạ Blighted Revulsion.",
+            "note": "Cần làm để nhận +40 Spirit từ Gemcrust Skull."
           },
           "gemcrust-skull": {
             "text": "Nhặt rồi dùng Gemcrust Skull."
@@ -2030,9 +2014,6 @@
       },
       "act5_z8": {
         "objectives": {
-          "anatolia": {
-            "text": "Tìm và hạ Anatolia, the Dawn Artist."
-          },
           "enter-fallen-estates": {
             "text": "Băng qua khu vườn để đến Fallen Estates."
           },
@@ -2213,7 +2194,7 @@
       "act6_z5": {
         "objectives": {
           "oriana": {
-            "text": "Tìm và lắng nghe Oriana rồi hạ Oriana, the Fractured tại Church of the Fractured."
+            "text": "Hạ Oriana, the Fractured tại Church of the Fractured rồi dùng Book of Specialisation nhặt được."
           },
           "domain-entrance": {
             "text": "Vào Domain of the Beast."
@@ -2258,7 +2239,8 @@
       "act6_z8": {
         "objectives": {
           "unlock-atlas": {
-            "text": "Nói chuyện với Doryani tại Ziggurat Refuge để bắt đầu Atlas."
+            "text": "Nói chuyện với Doryani tại Ziggurat Refuge rồi dùng Book of Specialisation từ Legacy of the Precursors.",
+            "note": "Nhận Waystone từ Doryani để mở bản đồ đầu tiên."
           }
         }
       }
