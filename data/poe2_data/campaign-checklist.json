@@ -1,7 +1,7 @@
 {
   "version": 4,
   "updated": "2026-12-11",
-  "source": "https://pathofbuild.io.vn/leveling/ (translated to English)",
+  "source": "https://pathofbuild.io.vn/leveling/ (Acts 1–4 base); https://poe2db.tw/us/Version_1.0.0 and https://pathofexile.gg/campaign/ (1.0 audit)",
   "acts": [
     {
       "id": "act1",
@@ -286,32 +286,21 @@
             },
             {
               "id": "s2",
-              "text": "Teleport to town."
+              "text": "Free the Hooded One at the Tree of Souls, then enter the Grim Tangle."
             }
           ]
-        },
-        {
-          "id": "act1_z7",
-          "name": "Clearfell Encampment (2)",
-          "objectives": [
-            {
-              "id": "s0",
-              "text": "Speak to Una."
-            },
-            {
-              "id": "s1",
-              "text": "Teleport to Grim Tangle."
-            }
-          ],
-          "type": "town"
         },
         {
           "id": "act1_z8",
           "name": "Grim Tangle",
           "objectives": [
             {
+              "id": "summon-una",
+              "text": "Summon Una in the Grim Tangle after freeing the Hooded One."
+            },
+            {
               "id": "s2",
-              "text": "Defeat Ervig, the Rotted Druid.",
+              "text": "Defeat Ervig, the Rotten Druid.",
               "optional": true,
               "boss": true,
               "rewards": [
@@ -429,13 +418,12 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Speak to Finn, Una and The Hooded One in town before going; Hooded One is revived and opens Identify."
+              "text": "Return to Clearfell Encampment and speak to the healed Hooded One to unlock item identification."
             },
             {
               "id": "s1",
-              "text": "REVIVAL: The Hooded One revives when you return to town. From now on, the Identify function can be used.",
-              "kind": "note",
-              "noteStyle": "info"
+              "text": "Speak to Renly after the Hooded One has been healed to start Finding the Forge.",
+              "optional": true
             },
             {
               "id": "s4",
@@ -547,23 +535,17 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Find Una's Lute Box in the house near checkpoint.",
-              "rewards": [
-                {
-                  "text": "Skill Points",
-                  "type": "points"
-                }
-              ],
-              "note": "Una's Lute +2 Weapon Set Skill Points."
+              "text": "Collect Una's Lute from the box in the farmhouse near the checkpoint."
             },
             {
               "id": "s1",
-              "text": "Bring Una's Lute back to Una for a reward."
-            },
-            {
-              "id": "s2",
-              "text": "Complete the Early Access encounter.",
-              "note": "Unlocks the Verisium Anvil."
+              "text": "Return the lute to Una in Clearfell Encampment and use the Book of Specialisation.",
+              "rewards": [
+                {
+                  "text": "+2 Weapon Set Passive Skill Points",
+                  "type": "points"
+                }
+              ]
             },
             {
               "id": "s4",
@@ -595,9 +577,9 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "(First character) Take Smithing Tools in the house.",
+              "text": "Bring the Smithing Tools from the workshop to Renly.",
               "optional": true,
-              "note": "Open Salvage Bench."
+              "note": "Unlocks the Salvage Bench."
             },
             {
               "id": "s1",
@@ -636,6 +618,17 @@
             {
               "id": "s6",
               "text": "Go upstairs → pull the Lever → speak to Leitis."
+            },
+            {
+              "id": "leitis-reward",
+              "text": "Speak to Leitis in Clearfell Encampment after rescuing her.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "Level 5 Uncut Skill Gem",
+                  "type": "item"
+                }
+              ]
             },
             {
               "id": "s7",
@@ -701,7 +694,7 @@
             },
             {
               "id": "s1",
-              "text": "Sau Candlemass, keep going deeper downstairs to find Geonor. The Manor has winding paths - stick to the downward route.",
+              "text": "Keep descending through the manor to reach Count Geonor.",
               "kind": "note",
               "noteStyle": "tip"
             },
@@ -979,7 +972,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "PATCH 0.5 PATHING: after rescuing Risu, no longer need to go back through Halani Gates to enter Traitor's Passage anymore; the current route already uses the new shortcut.",
+              "text": "After rescuing Risu, use the caravan route to reach Traitor's Passage.",
               "kind": "note",
               "noteStyle": "system"
             },
@@ -989,7 +982,7 @@
             },
             {
               "id": "s2",
-              "text": "Defeat Balbala, the Traitor.",
+              "text": "Free Balbala from the seals and defeat her to collect Balbala's Barya.",
               "optional": true,
               "boss": true,
               "rewards": [
@@ -998,13 +991,7 @@
                   "type": "item"
                 }
               ],
-              "note": "Djinn Barya + Uncut Skill Gem Lv6. Barya Lv28 can be skipped and taken in Deshar."
-            },
-            {
-              "id": "s3",
-              "text": "Most builders can leave Balbala at this time; taking backup Djinn Barya from 2 Vulture in Deshar will be easier and give a better Lv28 trial.",
-              "kind": "note",
-              "noteStyle": "tip"
+              "note": "Opens the Trial of the Sekhemas."
             },
             {
               "id": "s4",
@@ -1076,7 +1063,7 @@
             },
             {
               "id": "s1",
-              "text": "Go to the Trial of → Sekhemas to get Waypoint, to do it later in Lv28.",
+              "text": "Unlock the Trial of the Sekhemas waypoint.",
               "waypoint": true
             },
             {
@@ -1092,9 +1079,20 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "PATCH 0.5 pathing: find cracks in the ground and follow them to Lightless Passage / Well of Souls.",
+              "text": "Follow the cracks in the ground to the Lightless Passage and Well of Souls.",
               "kind": "note",
               "noteStyle": "system"
+            },
+            {
+              "id": "well-of-souls",
+              "text": "Speak to the Lurking Creature and Sin at the Well of Souls.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "Reveal Desecrated Modifiers",
+                  "type": "unlocks"
+                }
+              ]
             },
             {
               "id": "s1",
@@ -1113,12 +1111,6 @@
               "note": "Support Gem Lv2."
             },
             {
-              "id": "s3",
-              "text": "It is RECOMMENDED TO RUN THIS AREA BEFORE KETH to push Keth level up; Kabala will fall gem Lv7, useful for all classes.",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
               "id": "s4",
               "text": "Enter The Bone Pits."
             },
@@ -1134,12 +1126,6 @@
           "id": "act2_z9",
           "name": "The Bone Pits",
           "objectives": [
-            {
-              "id": "s1",
-              "text": "Complete the Early Access encounter.",
-              "optional": true,
-              "note": "Unlocks new recipes."
-            },
             {
               "id": "s2",
               "text": "Loot Effigy at checkpoint.",
@@ -1171,12 +1157,6 @@
               "text": "Teleport to town."
             },
             {
-              "id": "s8",
-              "text": "On the way, remember to loot Effigy at checkpoint.",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -1204,12 +1184,6 @@
           "name": "Keth",
           "objectives": [
             {
-              "id": "s1",
-              "text": "Complete the Early Access encounter.",
-              "optional": true,
-              "note": "Unlocks a new recipe."
-            },
-            {
               "id": "s2",
               "text": "Kill the snake until it drops Kabala Clan Relic."
             },
@@ -1221,29 +1195,12 @@
             },
             {
               "id": "s4",
-              "text": "Lower Kabala, Constrictor Queen at Venom Pit.",
+              "text": "Defeat Kabala, Constrictor Queen in the Venom Pit and use the Book of Specialisation.",
               "boss": true,
               "rewards": [
                 {
-                  "text": "Skill Gem Lv7",
-                  "type": "item"
-                },
-                {
-                  "text": "Skill Points",
+                  "text": "+2 Weapon Set Passive Skill Points",
                   "type": "points"
-                }
-              ],
-              "note": "+2 Weapon Set Skill Points; if you make Mastodon first, you will fall Skill Gem Lv7."
-            },
-            {
-              "id": "s5",
-              "text": "If you have done Mastodon Badlands first, Kabala will fall Skill Gem Lv7.",
-              "kind": "note",
-              "noteStyle": "tip",
-              "rewards": [
-                {
-                  "text": "Skill Gem Lv7",
-                  "type": "item"
                 }
               ]
             },
@@ -1402,6 +1359,10 @@
               "text": "Teleport to town."
             },
             {
+              "id": "horn-of-the-vastiri",
+              "text": "Have Zarka make the Horn of the Vastiri, then sound it at the front of the caravan in Traitor's Passage to open Deshar."
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -1414,41 +1375,22 @@
           "name": "Deshar",
           "objectives": [
             {
-              "id": "s1",
-              "text": "Complete the Early Access encounter.",
-              "note": "Unlocks Runic Inscriptions."
-            },
-            {
               "id": "s2",
-              "text": "Find Fallen Dekhara near tower.",
-              "rewards": [
-                {
-                  "text": "Skill Points",
-                  "type": "points"
-                }
-              ],
-              "note": "+2 Weapon Set Skill Points."
+              "text": "Find Lailuma's body, marked Fallen Dekhara, at the base of a tower and take the Final Letter."
             },
             {
               "id": "s3",
-              "text": "Take Letter from Lihl Lima → turn in to Shambrin in town."
+              "text": "Give the Final Letter to Shambrin at the Ardura Caravan and use the Book of Specialisation.",
+              "rewards": [
+                {
+                  "text": "+2 Weapon Set Passive Skill Points",
+                  "type": "points"
+                }
+              ]
             },
             {
               "id": "s4",
-              "text": "Lower 2 Vultures in the side area.",
-              "rewards": [
-                {
-                  "text": "Ascendancy",
-                  "type": "ascendancy"
-                }
-              ],
-              "note": "Backup Djinn Barya Lv28 - Ascendancy road is easier than Balbala."
-            },
-            {
-              "id": "s5",
-              "text": "This is an easy Ascendancy: Djinn Barya Lv28 from Vulture is usually much easier than Balbala.",
-              "kind": "note",
-              "noteStyle": "tip",
+              "text": "Defeat Hunin, Storm Caller and Mugin, Frost Bringer for a Djinn Barya.",
               "rewards": [
                 {
                   "text": "Ascendancy",
@@ -1556,7 +1498,7 @@
           "objectives": [
             {
               "id": "s1",
-              "text": "Made at about Lv28; when manually selecting Djinn Barya Lv28 from Deshar, do not use the default Barya Lv22."
+              "text": "Use Balbala's Barya to start the Trial of the Sekhemas."
             },
             {
               "id": "s2",
@@ -1571,31 +1513,18 @@
             },
             {
               "id": "s4",
-              "text": "Complete Trial.",
+              "text": "Defeat Rattlecage, the Earthbreaker and use the Altar of Ascendancy.",
               "rewards": [
                 {
-                  "text": "Ascendancy",
+                  "text": "First Ascendancy",
                   "type": "ascendancy"
+                },
+                {
+                  "text": "Uncut Spirit Gem",
+                  "type": "item"
                 }
               ],
-              "note": "First Ascendancy."
-            },
-            {
-              "id": "s5",
-              "text": "Smith of Kitava: white chest should be stored before ascend.",
-              "optional": true
-            },
-            {
-              "id": "s6",
-              "text": "Smith of Kitava (Warrior): a white chest piece should be stored before ascend because this ascendancy may prevent you from using magic/rare chest.",
-              "kind": "note",
-              "noteStyle": "warning",
-              "rewards": [
-                {
-                  "text": "Ascendancy",
-                  "type": "ascendancy"
-                }
-              ]
+              "note": "Rattlecage drops the Spirit Gem on your first kill."
             }
           ]
         },
@@ -1613,20 +1542,10 @@
               "boss": true
             },
             {
-              "id": "s2",
-              "text": "PATCH 0.5 pathing: the second Dreadnought has been abandoned; Jamanra, the Abomination is now directly hit in The Dreadnought.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s3",
               "text": "Jamanra, the Abomination begins in armor-broken state; a large physical burst can stun the boss before the lightning fence phase.",
               "kind": "note",
               "noteStyle": "tip"
-            },
-            {
-              "id": "s4",
-              "text": "Patch 0.5: the second Dreadnought area has been abandoned; Jamanra, the Abomination fights directly here."
             },
             {
               "id": "s5",
@@ -1803,12 +1722,6 @@
           "name": "Jungle Ruins",
           "objectives": [
             {
-              "id": "s0",
-              "text": "PATCH 0.5 pathing: the explorer camp is now only heading to the next area and the destination is shown on minimap; greatly reducing the time it takes to find the way.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s3",
               "text": "FATE OF THE VAAL: Jungle Ruins has the first Vaal Beacon (1/6). Clear pack around beacon to activate crystal.",
               "kind": "note",
@@ -1923,7 +1836,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "PATCH 0.5 ROUTING: currently entering Infested Barrens from Jungle Ruins; transitions can still change with live build.",
+              "text": "Enter Infested Barrens from Jungle Ruins.",
               "kind": "note",
               "noteStyle": "system"
             },
@@ -1989,32 +1902,19 @@
               "note": "Magic Amulet."
             },
             {
-              "id": "s4",
-              "text": "Complete the Early Access encounter.",
-              "optional": true,
-              "rewards": [
-                {
-                  "text": "Skill Gem Lv9",
-                  "type": "item"
-                }
-              ],
-              "note": "Skill Gem Lv9."
-            },
-            {
               "id": "s5",
-              "text": "Enter Temple of Chaos → take Waypoint → return.",
+              "text": "Unlock the Temple of Chaos waypoint.",
               "waypoint": true,
               "rewards": [
                 {
                   "text": "Ascendancy",
                   "type": "ascendancy"
                 }
-              ],
-              "note": "Open the Second Ascendancy."
+              ]
             },
             {
               "id": "s6",
-              "text": "Defeat Xyclucian, the Chimera → take Inscribed Ultimatum.",
+              "text": "Defeat Xyclucian, the Chimera and take the Chimeral Inscribed Ultimatum.",
               "boss": true,
               "rewards": [
                 {
@@ -2041,7 +1941,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Use Inscribed Ultimatum at the Trial door."
+              "text": "Use the Chimeral Inscribed Ultimatum to enter the Trial of Chaos."
             },
             {
               "id": "s1",
@@ -2049,26 +1949,15 @@
               "optional": true
             },
             {
-              "id": "s2",
-              "text": "Soul Core skip: the dodge roll between the slam and twist of the animation places the core to duplicate the core into the socket.",
-              "optional": true
-            },
-            {
               "id": "s3",
-              "text": "Complete Trial.",
+              "text": "Finish the Trial of Chaos and use the Altar of Ascendancy.",
               "rewards": [
                 {
                   "text": "Ascendancy",
                   "type": "ascendancy"
                 }
               ],
-              "note": "Second Ascendancy."
-            },
-            {
-              "id": "s4",
-              "text": "SOUL CORE SKIP: dodge roll in time between slam and animation puts the core that can multiply the core into sockets.",
-              "kind": "note",
-              "noteStyle": "tip"
+              "note": "Awards the next two Ascendancy points if this trial tier is new for your character."
             }
           ]
         },
@@ -2100,7 +1989,7 @@
             },
             {
               "id": "s5",
-              "text": "Open the Blackjaw door → to defeat Blackjaw, the Remnant → uses Flame Core.",
+              "text": "Open Blackjaw's door, defeat Blackjaw, the Remnant, and use the Flame Core.",
               "boss": true,
               "rewards": [
                 {
@@ -2178,12 +2067,6 @@
           "name": "Jungle Ruins (Return)",
           "objectives": [
             {
-              "id": "s0",
-              "text": "PATCH 0.5 ROUTING: after Sanctum returns to Jungle Ruins, use Large Soul Core on Stone Altar to reveal Matlan Waterways entrance.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
               "id": "s1",
               "text": "Use Large Soul Core on Stone Altar to make Matlan Waterways entrance appear."
             },
@@ -2206,23 +2089,13 @@
             },
             {
               "id": "s1",
-              "text": "Passes through pressure pads (6–8 per layout), activates on touch."
-            },
-            {
-              "id": "s2",
-              "text": "PATCH 0.5 QoL: lever has become a pressure pad to activate; the last canal is drained, no need for old portal-skip.",
-              "kind": "note",
-              "noteStyle": "system"
+              "text": "Activate the pressure plates along the route and pull the Canal Lever at the end."
             },
             {
               "id": "s3",
               "text": "FATE OF THE VAAL: 6/6 Beacon is here. Activation unlocks the Vaal Ruins portal; so enter early because the entrance may disappear.",
               "kind": "note",
               "noteStyle": "warning"
-            },
-            {
-              "id": "s4",
-              "text": "Go to the end of the zone; the last canal has been drained already in 0.5."
             },
             {
               "id": "s5",
@@ -2286,36 +2159,14 @@
               "note": "+30 Spirit + Uncut Spirit Gem Lv10."
             },
             {
-              "id": "s7",
-              "text": "Complete the Early Access encounter.",
-              "note": "Unlocks Unique Verisium Runeforging."
-            },
-            {
               "id": "s8",
-              "text": "Turn in Ignagduk's Ghastly Spear for Servi in town.",
+              "text": "Return Ignagduk's Ghastly Spear to Servi in town.",
               "rewards": [
                 {
                   "text": "Thawing Charm",
                   "type": "item"
-                },
-                {
-                  "text": "Staunching Charm",
-                  "type": "item"
-                },
-                {
-                  "text": "Antidote Charm",
-                  "type": "item"
-                },
-                {
-                  "text": "Dousing Charm",
-                  "type": "item"
-                },
-                {
-                  "text": "Grounding Charm",
-                  "type": "item"
                 }
-              ],
-              "note": "Charm choose 1 of 5."
+              ]
             },
             {
               "id": "s9",
@@ -2383,22 +2234,9 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "(First character) Defeat Mektul, the Forgemaster.",
+              "text": "Defeat Mektul, the Forgemaster and take the Hammer of Kamasa.",
               "optional": true,
-              "boss": true,
-              "rewards": [
-                {
-                  "text": "Uncut Skill Gem Lv10 + Artificer's Orb",
-                  "type": "item"
-                }
-              ],
-              "note": "Reforging Bench + Uncut Skill Gem Lv10 + Artificer's Orb."
-            },
-            {
-              "id": "s1",
-              "text": "Pay Hammer of Kamasa to Oswald to open Reforging Bench; alt character can be dropped.",
-              "kind": "note",
-              "noteStyle": "info"
+              "boss": true
             },
             {
               "id": "s2",
@@ -2408,7 +2246,21 @@
             },
             {
               "id": "s3",
-              "text": "Bring Hammer of Kamasa to Oswald to open Reforging Bench."
+              "text": "Return the Hammer of Kamasa to Oswald in the Ziggurat Encampment.",
+              "rewards": [
+                {
+                  "text": "Reforging Bench",
+                  "type": "unlocks"
+                },
+                {
+                  "text": "Level 11 Uncut Skill Gem",
+                  "type": "item"
+                },
+                {
+                  "text": "Artificer's Orb",
+                  "type": "item"
+                }
+              ]
             },
             {
               "id": "s4",
@@ -2487,7 +2339,7 @@
             },
             {
               "id": "s3",
-              "text": "Lower Ketzuli, High Priest of the Sun upstairs.",
+              "text": "Defeat Ketzuli, High Priest of the Sun on the upper floor.",
               "boss": true
             },
             {
@@ -2600,12 +2452,6 @@
               "note": "+2 Weapon Set Skill Points."
             },
             {
-              "id": "s4",
-              "text": "Complete the Early Access encounter.",
-              "optional": true,
-              "note": "Vaal Orb."
-            },
-            {
               "id": "s5",
               "text": "Enter The Black Chambers in the upper left."
             },
@@ -2631,10 +2477,6 @@
               "text": "Boss has 3 phases: caster → Doryani's Triumph under 50% → airborne. Prep defensive buffs before the mechanic phase.",
               "kind": "note",
               "noteStyle": "warning"
-            },
-            {
-              "id": "s2",
-              "text": "Wait about 30 seconds for loot."
             },
             {
               "id": "s3",
@@ -2693,13 +2535,25 @@
             },
             {
               "id": "s3",
-              "text": "PATCH 0.5: Rog has no quest role in this patch; boat/island selection is handled by Makoru.",
+              "text": "Collect the Boat Charter from Rog and give it to Makoru.",
               "kind": "note",
               "noteStyle": "system"
             },
             {
               "id": "s7",
               "text": "Speak to Makoru on the ship and choose a destination."
+            },
+            {
+              "id": "weapon-piece-plan",
+              "text": "Check the World Map for Matiki and weapon-piece markers before choosing your islands.",
+              "kind": "note",
+              "noteStyle": "tip"
+            },
+            {
+              "id": "runeseeker",
+              "text": "Start The Runeseeker in Kingsmarch if you want to unlock the Verisium Anvil.",
+              "optional": true,
+              "note": "The Act 4 quest is available in the core campaign."
             },
             {
               "id": "conquerors-lost-men-ritual-site",
@@ -2740,16 +2594,22 @@
             },
             {
               "id": "s1",
-              "text": "Shark Pit → Great White One.",
+              "text": "Enter the Shark Pit, defeat the Great White One and take the Shark Fin.",
               "optional": true,
-              "boss": true,
-              "note": "Shark Fin - turn in to Kaimana to finish Tribal Medicine; receive a choice Uncut Gem Lv11 + permanent Tukuama blessing."
+              "boss": true
             },
             {
               "id": "s2",
-              "text": "Turn in Shark Fin to Kaimana to finish Tribal Medicine; receive a choice Uncut Gem Lv11 (Skill/Spirit/Support) + permanent Tukuama blessing.",
+              "text": "Give the Shark Fin to Kaimana for Tribal Medicine. Use the Lesson you choose.",
               "kind": "note",
-              "noteStyle": "info"
+              "noteStyle": "info",
+              "note": "Find Kaimana in Ngakanu or in Kingsmarch after Tavakai. Choose Kaom's Lesson or Rakiata's Lesson.",
+              "rewards": [
+                {
+                  "text": "Permanent defensive bonus",
+                  "type": "choice"
+                }
+              ]
             },
             {
               "id": "s3",
@@ -2789,6 +2649,11 @@
               "id": "s1",
               "text": "Defeat Diamora, Song of Death.",
               "boss": true
+            },
+            {
+              "id": "weapon-piece",
+              "text": "If the quest marks a weapon piece here, summon the Hooded One and let him collect it.",
+              "optional": true
             },
             {
               "id": "s2",
@@ -2838,6 +2703,11 @@
               "boss": true
             },
             {
+              "id": "weapon-piece",
+              "text": "If the quest marks a weapon piece here, summon the Hooded One and let him collect it.",
+              "optional": true
+            },
+            {
               "id": "s2",
               "text": "Return to Ship → go to the next island."
             },
@@ -2865,9 +2735,15 @@
             },
             {
               "id": "s2",
-              "text": "Open Chapel → defeat Forael → use Goddess of Justice.",
+              "text": "Use the Chapel Key, defeat Forael, and interact with the Goddess of Justice.",
               "boss": true,
-              "note": "Flask choice."
+              "note": "Choose 30% increased Life or Mana Recovery from Flasks. You can change the choice at the statue.",
+              "rewards": [
+                {
+                  "text": "Flask Recovery",
+                  "type": "choice"
+                }
+              ]
             },
             {
               "id": "s3",
@@ -2889,6 +2765,11 @@
               "id": "s0",
               "text": "Defeat The Prisoner.",
               "boss": true
+            },
+            {
+              "id": "weapon-piece",
+              "text": "If the quest marks a weapon piece here, summon the Hooded One and let him collect it.",
+              "optional": true
             },
             {
               "id": "s1",
@@ -2943,10 +2824,16 @@
             },
             {
               "id": "s4",
-              "text": "Primal Arena → Blind Beast.",
+              "text": "Defeat the Blind Beast in the Primal Arena and use the Sulphite Potion.",
               "optional": true,
               "boss": true,
-              "note": "Greater Blank Rune."
+              "note": "+10% Lightning Resistance from the potion. The encounter also has a Greater Blank Rune and a Level 12 Uncut Skill Gem.",
+              "rewards": [
+                {
+                  "text": "+10% Lightning Resistance",
+                  "type": "permanent"
+                }
+              ]
             },
             {
               "id": "s5",
@@ -2978,7 +2865,12 @@
             },
             {
               "id": "s3",
-              "text": "Click on the cage → Talk to Matiki"
+              "text": "If Matiki is on this island, open the cage and speak to him."
+            },
+            {
+              "id": "weapon-piece",
+              "text": "If the quest marks a weapon piece here, summon the Hooded One and let him collect it.",
+              "optional": true
             },
             {
               "id": "s2",
@@ -2998,7 +2890,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Speak to Matiki at the well, then click the well."
+              "text": "Speak to Matiki at the Well of Passing, then interact with the well."
             },
             {
               "id": "s1",
@@ -3045,12 +2937,12 @@
             },
             {
               "id": "s1",
-              "text": "Trial of Ngakanu: complete the 3 clover-leaf tests and take the Tattoo.",
-              "note": "Choose +5% Fire/Cold/Lightning Resistance (recommended) or +5 Str/Dex/Int."
+              "text": "Complete Tawhoa's, Tasalio's and Ngamahu's tests and use one tattoo from each.",
+              "note": "Tawhoa: +5% Lightning Resistance or +5 Dexterity. Tasalio: +5% Cold Resistance or +5 Intelligence. Ngamahu: +5% Fire Resistance or +5 Strength."
             },
             {
               "id": "s2",
-              "text": "Defeat Yama the White.",
+              "text": "Defeat Yama the White and pick up the Silver Coin.",
               "boss": true
             },
             {
@@ -3071,14 +2963,13 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Speak to Navali & Hinekora.",
+              "text": "Speak to Navali and Hinekora, then use the Tattoo of Hinekora.",
               "rewards": [
                 {
-                  "text": "Skill Points",
+                  "text": "+2 Weapon Set Passive Skill Points",
                   "type": "points"
                 }
-              ],
-              "note": "+2 Skill Points."
+              ]
             },
             {
               "id": "s1",
@@ -3092,7 +2983,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Find Dead Man's Chest for Torn Map Piece",
+              "text": "Find Dead Man's Chest for the Ripped Map Piece.",
               "optional": true
             },
             {
@@ -3190,8 +3081,28 @@
           "objectives": [
             {
               "id": "s4",
-              "text": "Complete the Early Access encounter.",
-              "note": "Open Runesmithing of Knowledge / 13 Ancient Runes."
+              "text": "Turn in the four map pieces in Kingsmarch, then sail to Plunder's Point with Makoru.",
+              "optional": true
+            },
+            {
+              "id": "expedition",
+              "text": "Summon Dannig at the Expedition site and finish the encounter.",
+              "optional": true
+            },
+            {
+              "id": "deserted-post",
+              "text": "Continue to the Deserted Post and finish The Runeseeker.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "Verisium Anvil",
+                  "type": "unlocks"
+                },
+                {
+                  "text": "300 Verisium",
+                  "type": "item"
+                }
+              ]
             }
           ]
         },
@@ -3199,6 +3110,10 @@
           "id": "act4_z15",
           "name": "Arastas",
           "objectives": [
+            {
+              "id": "before-arastas",
+              "text": "Once you have three weapon pieces, speak to the Hooded One and Makoru in Kingsmarch to open the route to Arastas."
+            },
             {
               "id": "s0",
               "text": "Missionari Lorandis → follow him → break the shield."
@@ -3306,8 +3221,8 @@
             },
             {
               "id": "s2",
-              "text": "Return and speak to The Hooded One.",
-              "note": "Continue to Oriath in Act 5."
+              "text": "Return to Kingsmarch, speak to the Hooded One and sail for Oriath Harbour.",
+              "note": "Starts Act 5."
             },
             {
               "id": "conquerors-supplies",
@@ -3326,9 +3241,39 @@
       "title": "Act 5 - Oriath",
       "areas": [
         {
+          "id": "act5_z1",
+          "name": "Oriath Harbour",
+          "objectives": [
+            {
+              "id": "free-cedrus",
+              "text": "Speak to the Hooded One, then free Cedrus at the City Walls."
+            },
+            {
+              "id": "odyg",
+              "text": "Defeat Odyg, the Watch Sergeant and follow Cedrus into the Hideaway.",
+              "boss": true
+            },
+            {
+              "id": "conquerors-supplies",
+              "text": "Loot the guarded Conquerors supply cache.",
+              "optional": true,
+              "note": "Supplies for Varric's missions."
+            }
+          ]
+        },
+        {
           "id": "act5_z0",
           "name": "The Hideaway",
           "objectives": [
+            {
+              "id": "infiltrate-oriath",
+              "text": "Speak to Cedrus and the Hooded One, then head to the Slums of Theopolis."
+            },
+            {
+              "id": "restoring-the-supply",
+              "text": "Speak to Elwynian about the well to start Restoring the Supply.",
+              "optional": true
+            },
             {
               "id": "conquerors-enslavement-quarry",
               "text": "Complete Enslavement Quarry with Varric.",
@@ -3357,21 +3302,19 @@
           "type": "town"
         },
         {
-          "id": "act5_z1",
-          "name": "Oriath Harbour",
-          "objectives": [
-            {
-              "id": "conquerors-supplies",
-              "text": "Loot the guarded Conquerors supply cache.",
-              "optional": true,
-              "note": "Supplies for Varric's missions."
-            }
-          ]
-        },
-        {
           "id": "act5_z2",
           "name": "Slums of Theopolis",
           "objectives": [
+            {
+              "id": "ursea",
+              "text": "Defeat Ursea, Matron of the Slumborn.",
+              "boss": true,
+              "optional": true
+            },
+            {
+              "id": "enter-cisterns",
+              "text": "Find the entrance to the Cisterns."
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3385,6 +3328,27 @@
           "name": "The Cisterns",
           "objectives": [
             {
+              "id": "vermin-lord",
+              "text": "Defeat the Vermin Lord and find the route to the Plaza of Patrons.",
+              "boss": true
+            },
+            {
+              "id": "restore-waterwheel",
+              "text": "Destroy the Roach Nests blocking the Waterwheel.",
+              "optional": true
+            },
+            {
+              "id": "mysterious-vial",
+              "text": "Return to Elwynian in the Hideaway and drink the Mysterious Vial.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "5% increased Maximum Life",
+                  "type": "permanent"
+                }
+              ]
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3396,6 +3360,16 @@
           "id": "act5_z4",
           "name": "Plaza of Patrons",
           "objectives": [
+            {
+              "id": "profane-colossus",
+              "text": "Defeat the Profane Colossus and find the entrance to the Eternal Pantheon.",
+              "boss": true
+            },
+            {
+              "id": "dear-veronica",
+              "text": "Summon Cedrus to start Dear Veronica and find the entrance to the Grand Arena.",
+              "optional": true
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3409,6 +3383,23 @@
           "name": "The Grand Arena",
           "objectives": [
             {
+              "id": "thrax",
+              "text": "Defeat Thrax, Cyclops of Trarthus and pick up Veronica.",
+              "boss": true,
+              "optional": true
+            },
+            {
+              "id": "veronica-hand-in",
+              "text": "Bring Veronica to Cedrus and Elwynian in the Hideaway and use the Book of Specialisation.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "+2 Weapon Set Passive Skill Points",
+                  "type": "points"
+                }
+              ]
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3420,6 +3411,16 @@
           "id": "act5_z6",
           "name": "Eternal Pantheon",
           "objectives": [
+            {
+              "id": "phanos",
+              "text": "Defeat Phanos, Last Disciple of Auria in the neglected temple.",
+              "boss": true,
+              "optional": true
+            },
+            {
+              "id": "temple-of-innocence",
+              "text": "Find the Temple of Innocence, summon Cedrus and the Hooded One, then speak to Innocence."
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3433,29 +3434,15 @@
           "name": "The Hallowed Tombs",
           "objectives": [
             {
-              "id": "conquerors-supplies",
-              "text": "Loot the guarded Conquerors supply cache.",
-              "optional": true,
-              "note": "Supplies for Varric's missions."
-            }
-          ]
-        },
-        {
-          "id": "act5_z8",
-          "name": "Gardens of Cecilia",
-          "objectives": [
+              "id": "caelus",
+              "text": "Defeat Caelus, Blighted Knight and find the route to the Gardens of Cecilia.",
+              "boss": true
+            },
             {
-              "id": "conquerors-supplies",
-              "text": "Loot the guarded Conquerors supply cache.",
-              "optional": true,
-              "note": "Supplies for Varric's missions."
-            }
-          ]
-        },
-        {
-          "id": "act5_z9",
-          "name": "Fallen Estates",
-          "objectives": [
+              "id": "crypt-entrance",
+              "text": "Find the entrance to the Blighted Crypt for The Blighted.",
+              "optional": true
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3469,17 +3456,33 @@
           "name": "Blighted Crypt",
           "objectives": [
             {
-              "id": "conquerors-supplies",
-              "text": "Loot the guarded Conquerors supply cache.",
+              "id": "heart-of-the-blight",
+              "text": "Summon Elwynian, destroy the Heart of the Blight and defeat the Blighted Revulsion.",
+              "boss": true,
+              "optional": true
+            },
+            {
+              "id": "gemcrust-skull",
+              "text": "Pick up and use the Gemcrust Skull.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
-            }
-          ]
-        },
-        {
-          "id": "act5_z11",
-          "name": "Estate of the High Templar",
-          "objectives": [
+              "rewards": [
+                {
+                  "text": "+40 Spirit",
+                  "type": "permanent"
+                }
+              ]
+            },
+            {
+              "id": "blighted-hand-in",
+              "text": "Return to Elwynian in the Hideaway for the quest reward.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "Level 14 Uncut Skill Gem",
+                  "type": "item"
+                }
+              ]
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3489,9 +3492,40 @@
           ]
         },
         {
-          "id": "act5_z12",
-          "name": "The Undercroft",
+          "id": "act5_z8",
+          "name": "Gardens of Cecilia",
           "objectives": [
+            {
+              "id": "anatolia",
+              "text": "Find and defeat Anatolia, the Dawn Artist.",
+              "boss": true,
+              "optional": true
+            },
+            {
+              "id": "enter-fallen-estates",
+              "text": "Cross the gardens to the Fallen Estates."
+            },
+            {
+              "id": "conquerors-supplies",
+              "text": "Loot the guarded Conquerors supply cache.",
+              "optional": true,
+              "note": "Supplies for Varric's missions."
+            }
+          ]
+        },
+        {
+          "id": "act5_z9",
+          "name": "Fallen Estates",
+          "objectives": [
+            {
+              "id": "high-templar-gate",
+              "text": "At the estate gate, summon Cedrus and Elwynian and enter the Estate of the High Templar."
+            },
+            {
+              "id": "den-of-pleasure-entrance",
+              "text": "Find the side entrance to the Den of Pleasure.",
+              "optional": true
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3505,6 +3539,69 @@
           "name": "Den of Pleasure",
           "objectives": [
             {
+              "id": "armando",
+              "text": "Defeat Armando, the Showman in the Theater of Flesh and use the Book of Specialisation.",
+              "boss": true,
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "+2 Weapon Set Passive Skill Points",
+                  "type": "points"
+                },
+                {
+                  "text": "5 Rogue's Markers",
+                  "type": "item"
+                }
+              ]
+            },
+            {
+              "id": "conquerors-supplies",
+              "text": "Loot the guarded Conquerors supply cache.",
+              "optional": true,
+              "note": "Supplies for Varric's missions."
+            }
+          ]
+        },
+        {
+          "id": "act5_z11",
+          "name": "Estate of the High Templar",
+          "objectives": [
+            {
+              "id": "dining-hall-busts",
+              "text": "Speak to Elwynian, collect the four busts and place them on the Dining Hall plinths."
+            },
+            {
+              "id": "siro",
+              "text": "Defeat Siro, the Tortured Beast and enter the Undercroft.",
+              "boss": true
+            },
+            {
+              "id": "conquerors-supplies",
+              "text": "Loot the guarded Conquerors supply cache.",
+              "optional": true,
+              "note": "Supplies for Varric's missions."
+            }
+          ]
+        },
+        {
+          "id": "act5_z12",
+          "name": "The Undercroft",
+          "objectives": [
+            {
+              "id": "rafe",
+              "text": "Talk to Rafe in the Makeshift Prison to start The Rat Eater.",
+              "optional": true
+            },
+            {
+              "id": "rafe-leads",
+              "text": "Follow Rafe's leads in the Blighted Crypt, Den of Pleasure and the Cisterns.",
+              "optional": true
+            },
+            {
+              "id": "cradle-entrance",
+              "text": "Find the way into the Cradle of the Nine."
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3516,6 +3613,26 @@
           "id": "act5_z14",
           "name": "Cradle of the Nine",
           "objectives": [
+            {
+              "id": "choosing-ceremony",
+              "text": "Watch the Choosing Ceremony and speak to Essie at the sarcophagus."
+            },
+            {
+              "id": "paulius",
+              "text": "Defeat Paulius, Protector of the Nine, then speak to Innocence and witness the Transference.",
+              "boss": true
+            },
+            {
+              "id": "twilight-doctrine",
+              "text": "Use the Twilight Doctrine if you collect it here.",
+              "optional": true,
+              "rewards": [
+                {
+                  "text": "Experience",
+                  "type": "item"
+                }
+              ]
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3529,6 +3646,11 @@
           "name": "The Procession Hall",
           "objectives": [
             {
+              "id": "nero",
+              "text": "Defeat Nero, Pontifex of Utopia and enter the Noble Terraces.",
+              "boss": true
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3540,6 +3662,11 @@
           "id": "act5_z16",
           "name": "Noble Terraces",
           "objectives": [
+            {
+              "id": "sea-gate",
+              "text": "Reach the Sea Gate, witness Lumerius' speech, defeat Magnus and open the gate.",
+              "boss": true
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3553,6 +3680,15 @@
           "name": "Square of the Saviour",
           "objectives": [
             {
+              "id": "lumerius",
+              "text": "Speak to the Hooded One, reach the Beast and defeat Lumerius, the Saviour.",
+              "boss": true
+            },
+            {
+              "id": "act-six",
+              "text": "Continue to All That Remains to begin Act 6."
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3561,7 +3697,7 @@
           ]
         }
       ],
-      "subtitle": "Conquerors of Wraeclast rewards for Oriath. Areas are listed by level."
+      "subtitle": "Fight through Oriath and open the Sea Gate."
     },
     {
       "id": "act6",
@@ -3569,9 +3705,28 @@
       "title": "Act 6 - The Edge of Oblivion",
       "areas": [
         {
+          "id": "act6_z0",
+          "name": "All That Remains",
+          "objectives": [
+            {
+              "id": "enter-expanse",
+              "text": "Talk to the Hooded One and enter the Corrupted Expanse."
+            }
+          ],
+          "type": "town"
+        },
+        {
           "id": "act6_z1",
           "name": "Corrupted Expanse",
           "objectives": [
+            {
+              "id": "three-dreams",
+              "text": "Find the routes to Asala's, Doryani's and Tavakai's dreams."
+            },
+            {
+              "id": "open-orianas-dream",
+              "text": "After all three rescues, return to the Hooded One and enter Oriana's Dream."
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3585,6 +3740,11 @@
           "name": "Asala's Dream",
           "objectives": [
             {
+              "id": "rescue-asala",
+              "text": "Speak to the Hooded One, defeat Asala, the Divine Sekhema, then open the cocoon and talk to Asala.",
+              "boss": true
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3596,6 +3756,11 @@
           "id": "act6_z3",
           "name": "Doryani's Dream",
           "objectives": [
+            {
+              "id": "rescue-doryani",
+              "text": "Speak to the Hooded One, defeat Doryani, the Prodigium, then open the cocoon and talk to Doryani.",
+              "boss": true
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3609,6 +3774,11 @@
           "name": "Tavakai's Dream",
           "objectives": [
             {
+              "id": "rescue-tavakai",
+              "text": "Speak to the Hooded One, defeat Tavakai, the Ngakuramakoi, then open the cocoon and talk to Tavakai.",
+              "boss": true
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3620,6 +3790,21 @@
           "id": "act6_z5",
           "name": "Oriana's Dream",
           "objectives": [
+            {
+              "id": "oriana",
+              "text": "Find and listen to Oriana, then defeat Oriana, the Fractured in the Church of the Fractured.",
+              "boss": true,
+              "rewards": [
+                {
+                  "text": "+2 Weapon Set Passive Skill Points",
+                  "type": "points"
+                }
+              ]
+            },
+            {
+              "id": "domain-entrance",
+              "text": "Enter the Domain of the Beast."
+            },
             {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
@@ -3633,6 +3818,15 @@
           "name": "Domain of the Beast",
           "objectives": [
             {
+              "id": "domain-essences",
+              "text": "Collect Essences from the crystals along the route.",
+              "optional": true
+            },
+            {
+              "id": "nexus-entrance",
+              "text": "Find the entrance to the Nexus of Nightmare."
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
@@ -3645,350 +3839,46 @@
           "name": "Nexus of Nightmare",
           "objectives": [
             {
+              "id": "the-beast",
+              "text": "Defeat the Beast.",
+              "boss": true
+            },
+            {
+              "id": "optional-strongboxes",
+              "text": "Open the Strongboxes after defeating the Beast.",
+              "optional": true
+            },
+            {
+              "id": "doryani-finale",
+              "text": "Watch the finale, speak to Doryani and quick-travel to the Ziggurat Refuge."
+            },
+            {
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
               "note": "Supplies for Varric's missions."
             }
           ]
-        }
-      ],
-      "subtitle": "Conquerors of Wraeclast supply caches in Act 6."
-    },
-    {
-      "id": "interlude1",
-      "num": 5,
-      "title": "Interlude I - Ogham - The Refuge (Early Access)",
-      "areas": [
+        },
         {
-          "id": "interlude1_z0",
-          "name": "Interlude 5.1 - Ogham, The Refuge",
+          "id": "act6_z8",
+          "name": "The Ziggurat Refuge",
           "objectives": [
             {
-              "id": "s0",
-              "text": "Interludes have permanent rewards that can be missed - finish all 3 before Maps.",
-              "kind": "note",
-              "noteStyle": "warning"
-            },
-            {
-              "id": "s1",
-              "text": "Resistances drop as soon as you enter an Interlude - only zone in when ready to run it.",
-              "kind": "note",
-              "noteStyle": "warning"
-            },
-            {
-              "id": "s2",
-              "text": "Travel to The Refuge (Ogham) via The Hooded One → speak to The Hooded One."
-            },
-            {
-              "id": "s3",
-              "text": "Enter Scorched Farmlands (Waypoint). The northern Blackwood exit is blocked by Darkness - clear Stones of Serle first.",
-              "waypoint": true
-            },
-            {
-              "id": "s4",
-              "text": "Holten has Altars of Omen that can drop Omens / Dark Omens.",
-              "kind": "note",
-              "noteStyle": "info"
-            },
-            {
-              "id": "s5",
-              "text": "Defeat Isolde & Heldra to the east.",
-              "optional": true,
-              "boss": true
-            },
-            {
-              "id": "s6",
-              "text": "Stones of Serle to the south → activate 6 Runed Megaliths to clear Darkness."
-            },
-            {
-              "id": "s7",
-              "text": "Soul of the Ferryman at the docks in Holten.",
-              "optional": true,
-              "note": "Greater Runes ~2000g."
-            },
-            {
-              "id": "s8",
-              "text": "Through Blackwood → reach Holten; Altars of Omen here drop Omens / Dark Omens."
-            },
-            {
-              "id": "s9",
-              "text": "In Holten, defeat Godwin & Sigbert.",
-              "boss": true,
-              "note": "Drops Blacksmith's Whetstone."
-            },
-            {
-              "id": "s10",
-              "text": "From Holten there are 2 branches to clear: Wolvenhold (Oswin) and Holten Estate (story).",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
-              "id": "s11",
-              "text": "Clear both branches: Wolvenhold (Oswin) and Holten Estate (story)."
-            },
-            {
-              "id": "s12",
-              "text": "Wolvenhold → defeat Oswin, the Dread Warden → use Warden's Ledger.",
-              "boss": true,
+              "id": "unlock-atlas",
+              "text": "Speak to Doryani in the Ziggurat Refuge to begin the Atlas.",
               "rewards": [
                 {
-                  "text": "Skill Points",
-                  "type": "points"
+                  "text": "Atlas",
+                  "type": "unlocks"
                 }
-              ],
-              "note": "+2 Skill Points; boss can also drop a unique + Vaal Orb."
-            },
-            {
-              "id": "s13",
-              "text": "Holten Estate → up 2 staircases through the maze → upper floor → defeat Thane Wulfric & Lady Elswyth.",
-              "boss": true
-            },
-            {
-              "id": "s14",
-              "text": "Complete Interlude 5.1 → return to town."
+              ]
             }
           ],
           "type": "town"
         }
       ],
-      "subtitle": "Legacy route from before patch 1.0.\nTake ALL quests on the 3 mini-maps. Recommended order: Interlude II (center) → Interlude I (left) → Interlude III (right). Center is longest/hardest - run while monsters are lower level."
-    },
-    {
-      "id": "interlude2",
-      "num": 6,
-      "title": "Interlude II - Khari Bazaar (Early Access)",
-      "areas": [
-        {
-          "id": "interlude2_z0",
-          "name": "Interlude 5.2 - Khari Bazaar",
-          "objectives": [
-            {
-              "id": "s0",
-              "text": "Orbala's 7 Boons can be changed anytime by returning to the pillar.",
-              "kind": "note",
-              "noteStyle": "info"
-            },
-            {
-              "id": "s1",
-              "text": "Go to Khari Crossing via the Hooded One."
-            },
-            {
-              "id": "s2",
-              "text": "Defeat Akthi & Anundr → speak to Risu. (Go to bottom-right)",
-              "boss": true,
-              "rewards": [
-                {
-                  "text": "Skill Points",
-                  "type": "points"
-                }
-              ],
-              "note": "+2 Skill Points."
-            },
-            {
-              "id": "s3",
-              "text": "Navigation: beetle chests/rune drop lead up the eastern stairs; Wayfinder's Seals point west to Pools of Kathal.",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
-              "id": "s4",
-              "text": "Torbek at Khari Crossing.",
-              "optional": true,
-              "note": "Discount rare caster weapons."
-            },
-            {
-              "id": "s5",
-              "text": "Go to Pools of Kathal (Waypoint); has a guaranteed Expedition and the entrance to Sel Khari Sanctuary.",
-              "waypoint": true
-            },
-            {
-              "id": "s6",
-              "text": "Sel Khari Sanctuary: (Optional) Two Wishes - place Yoon's Barya & Rangeen's Barya to choose 2 rare jewelry.",
-              "optional": true,
-              "note": "2× Rare Ring/Amulet/Jewel."
-            },
-            {
-              "id": "s7",
-              "text": "End of Sel Khari Sanctuary → defeat Elzarah, the Cobra Lord → Asala & Jado appear.",
-              "boss": true
-            },
-            {
-              "id": "s8",
-              "text": "Enter Skullmaw Stairway in Molten Shrine, find seals. → Activate Molten One's Gift",
-              "note": "+5% Maximum Life."
-            },
-            {
-              "id": "s9",
-              "text": "If Molten One's Gift is bugged, find all seals then reset the instance. Skullmaw Stairway is inside Molten Shrine, northeast.",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
-              "id": "s10",
-              "text": "Enter Qimah → use Orbala's Pillar → choose 1 of 7 Boons; can be changed anytime."
-            },
-            {
-              "id": "s11",
-              "text": "Summon Jado to open Qimah Reservoir."
-            },
-            {
-              "id": "s12",
-              "text": "Qimah Reservoir → 2 Sacred Wells.",
-              "optional": true,
-              "note": "Currency: Regal/Exalt/Alchemy."
-            },
-            {
-              "id": "s13",
-              "text": "Rare Bloodbilge → click giant vase to spawn.",
-              "optional": true,
-              "boss": true,
-              "rewards": [
-                {
-                  "text": "Skill Gem",
-                  "type": "item"
-                }
-              ],
-              "note": "Exalt + Vaal Orb + Skill Gem."
-            },
-            {
-              "id": "s14",
-              "text": "Defeat finale boss Azmadi, the Faridun Prince → interact with Grand Barya → Jado / Asala.",
-              "boss": true
-            },
-            {
-              "id": "s15",
-              "text": "Complete Interlude 5.2 → return to town."
-            }
-          ],
-          "type": "town"
-        }
-      ],
-      "subtitle": "Legacy route from before patch 1.0.\nTake ALL quests on the 3 mini-maps. Recommended order: Interlude II (center) → Interlude I (left) → Interlude III (right). Center is longest/hardest - run while monsters are lower level."
-    },
-    {
-      "id": "interlude3",
-      "num": 7,
-      "title": "Interlude III - Mount Kriar → Maps (Early Access)",
-      "areas": [
-        {
-          "id": "interlude3_z0",
-          "name": "Interlude 5.3 - Mount Kriar, The Glade",
-          "objectives": [
-            {
-              "id": "s0",
-              "text": "Mount Kriar has a fairly stable layout/POIs; Elder Maddox is usually around 10–11 o'clock.",
-              "kind": "note",
-              "noteStyle": "tip"
-            },
-            {
-              "id": "s1",
-              "text": "Go to Mount Kriar via the Hooded One → enter Ashen Forest through The Glade."
-            },
-            {
-              "id": "s2",
-              "text": "Find Ancient Monument in Ashen Forest.",
-              "note": "Skill Gem level scales with Interlude completion order."
-            },
-            {
-              "id": "s3",
-              "text": "Go to Kriar Village → defeat Lythara, the Wayward Spear.",
-              "boss": true,
-              "rewards": [
-                {
-                  "text": "+40 Spirit",
-                  "type": "permanent"
-                }
-              ],
-              "note": "+40 Spirit + Spirit Gem (order-dependent) + Gemcrust Skull."
-            },
-            {
-              "id": "s4",
-              "text": "Interlude Skill/Spirit gem levels scale with the order you complete them, so gem level is not fixed.",
-              "kind": "note",
-              "noteStyle": "info"
-            },
-            {
-              "id": "s5",
-              "text": "Go to Glacial Tarn → enter Howling Caves → defeat The Abominable Yeti → take Icy Tusks.",
-              "boss": true
-            },
-            {
-              "id": "s6",
-              "text": "Turn in Icy Tusks for Hilda.",
-              "rewards": [
-                {
-                  "text": "Skill Points",
-                  "type": "points"
-                }
-              ],
-              "note": "Book of Specialization +2 Skill Points."
-            },
-            {
-              "id": "s7",
-              "text": "Return to Glacial Tarn → defeat Rakkar, the Frozen Talon to the NW to open the path to Kriar Peaks.",
-              "boss": true
-            },
-            {
-              "id": "s8",
-              "text": "Kriar Peaks → find Elder Maddox around the 10–11 o'clock direction.",
-              "note": "Free Unique Item."
-            },
-            {
-              "id": "s9",
-              "text": "Go to Etched Ravine → defeat Stormgore, the Guardian → open The Cuachic Vault.",
-              "boss": true
-            },
-            {
-              "id": "s10",
-              "text": "Enter The Cuachic Vault; (Optional) Ancient Treasures: open Sealed Vaults with Small Soul Cores.",
-              "optional": true,
-              "note": "Currency / loot."
-            },
-            {
-              "id": "s11",
-              "text": "Reach finale bosses Zolin & Zelina → defeat them to continue Fate of the Vaal.",
-              "boss": true
-            },
-            {
-              "id": "s12",
-              "text": "FATE OF THE VAAL: 6 Vaal Beacons are spread across Mount Kriar zones. Stormgore opens Cuachic Vault; defeat Zolin & Zelina to continue the storyline.",
-              "kind": "note",
-              "noteStyle": "system"
-            },
-            {
-              "id": "s13",
-              "text": "Fate of the Vaal: 6 Vaal Beacons are spread across Mount Kriar zones; complete them to power the Temple.",
-              "optional": true
-            },
-            {
-              "id": "s14",
-              "text": "After completing all 3 Interludes, speak to The Hooded One in Kingsmarch.",
-              "rewards": [
-                {
-                  "text": "Skill Points",
-                  "type": "points"
-                }
-              ],
-              "note": "+2 Skill Points."
-            },
-            {
-              "id": "s15",
-              "text": "Complete the Early Access encounter."
-            },
-            {
-              "id": "s17",
-              "text": "Go to Oriath → speak to The Hooded One → Doryani."
-            },
-            {
-              "id": "s16",
-              "text": "Open the Endgame Atlas / Maps → start your first map (Lv58–60).",
-              "note": "Endgame begins."
-            }
-          ]
-        }
-      ],
-      "subtitle": "Legacy route from before patch 1.0.\nTake ALL quests on the 3 mini-maps. Recommended order: Interlude II (center) → Interlude I (left) → Interlude III (right). Center is longest/hardest - run while monsters are lower level."
+      "subtitle": "Free the dreamers, defeat the Beast and unlock the Atlas."
     }
   ]
 }
