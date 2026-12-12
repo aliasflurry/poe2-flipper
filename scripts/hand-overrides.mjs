@@ -78,9 +78,9 @@ export const HAND = {
   "Chọn +5% Fire/Cold/Lightning Resistance (khuyên dùng) hoặc +5 Str/Dex/Int.":
     "Choose +5% Fire/Cold/Lightning Resistance (recommended) or +5 Str/Dex/Int.",
   "Waypoint → đi Kedge Bay.":
-    "Waypoint → go to Kedge Bay.",
+    "Waypoint → Return to Ship → go to Kedge Bay.",
   "Về town → Dannig → lấy Verisium Spikes.":
-    "Return to town → Dannig → take Verisium Spikes.",
+    "Bring the ingots to Dannig in Kingsmarch and take the Verisium Spikes.",
   "Omniphobia là nguồn +2 Skill Points; Blind Beast ở Isle of Kin giờ chỉ rơi Greater Blank Rune.":
     "Omniphobia is the +2 Skill Points source; Blind Beast on Isle of Kin now only drops a Greater Blank Rune.",
   "Missionari Lorandis → đi theo → phá shield.":
