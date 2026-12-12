@@ -2373,9 +2373,9 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Complete the League mechanic.",
+              "text": "Collect Frayed Map Piece",
               "optional": true,
-              "note": "Torn Map Piece (1/4)."
+              "note": "Look near the top of the map."
             },
             {
               "id": "s1",
@@ -2425,7 +2425,7 @@
             },
             {
               "id": "s2",
-              "text": "Speak to the Hooded One → Waypoint back to town."
+              "text": "Teleport back to town"
             }
           ]
         },
@@ -2433,6 +2433,11 @@
           "id": "act4_z3",
           "name": "Kingsmarch - Hideout",
           "objectives": [
+            {
+              "id": "s2",
+              "text": "Turn in the Frayed Map Piece to Dannig.",
+              "optional": true
+            },
             {
               "id": "s0",
               "text": "Speak to Ange → Shoreline Hideout."
@@ -2451,9 +2456,8 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Complete the League mechanic.",
-              "optional": true,
-              "note": "Torn Map Piece (1/4)."
+              "text": "Collect Corpse Piece for Ragged Map Piece",
+              "optional": true
             },
             {
               "id": "s1",
@@ -2462,7 +2466,7 @@
             },
             {
               "id": "s2",
-              "text": "Speak to the Hooded One → Waypoint → go to the next island."
+              "text": "Return to Ship → go to the next island."
             }
           ]
         },
@@ -2513,9 +2517,8 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Complete the League mechanic.",
-              "optional": true,
-              "note": "Torn Map Piece (1/4)."
+              "text": "Find Flayed Sailor for Torn Map Piece",
+              "optional": true
             },
             {
               "id": "s1",
@@ -2575,6 +2578,10 @@
               "id": "s1",
               "text": "Defeat Krutog, Lord of Kin at The Tyrant Throne.",
               "boss": true
+            },
+            {
+              "id": "s3",
+              "text": "Click on the cage → Talk to Matiki"
             },
             {
               "id": "s2",

@@ -1333,8 +1333,8 @@
       "act4_z1": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Thu thập Frayed Map Piece",
+            "note": "Tìm ở gần phía trên bản đồ."
           },
           "s1": {
             "text": "Vào Shark Pit → hạ Great White One.",
@@ -1361,12 +1361,15 @@
             "text": "Hạ Diamora, Song of Death."
           },
           "s2": {
-            "text": "Nói Hooded One → Waypoint về town."
+            "text": "Dịch chuyển về thị trấn"
           }
         }
       },
       "act4_z3": {
         "objectives": {
+          "s2": {
+            "text": "Giao Frayed Map Piece cho Dannig."
+          },
           "s0": {
             "text": "Nói Ange → Shoreline Hideout."
           },
@@ -1379,14 +1382,13 @@
       "act4_z4": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Thu thập Corpse Piece để nhận Ragged Map Piece"
           },
           "s1": {
             "text": "Hạ Scourge of the Skies."
           },
           "s2": {
-            "text": "Nói Hooded One → Waypoint → đi đảo tiếp."
+            "text": "Quay lại tàu → đi đến đảo tiếp theo."
           }
         }
       },
@@ -1421,8 +1423,7 @@
       "act4_z7": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Tìm Flayed Sailor để lấy Torn Map Piece"
           },
           "s1": {
             "text": "Doomed Mine / Fossilised Formation.",
@@ -1453,6 +1454,9 @@
           },
           "s1": {
             "text": "Hạ Krutog, Lord of Kin tại The Tyrant Throne."
+          },
+          "s3": {
+            "text": "Nhấp vào lồng → Nói chuyện với Matiki"
           },
           "s2": {
             "text": "Waypoint về Kingsmarch."

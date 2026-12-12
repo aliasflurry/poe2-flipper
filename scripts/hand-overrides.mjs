@@ -48,9 +48,9 @@ export const HAND = {
   "Giao Shark Fin cho Kaimana để hoàn thành Tribal Medicine; nhận lựa chọn Uncut Gem Lv11 (Skill/Spirit/Support) + Tukuama blessing vĩnh viễn.":
     "Turn in Shark Fin to Kaimana to finish Tribal Medicine; receive a choice Uncut Gem Lv11 (Skill/Spirit/Support) + permanent Tukuama blessing.",
   "Nói Hooded One → Waypoint về town.":
-    "Speak to the Hooded One → Waypoint back to town.",
+    "Teleport back to town",
   "Nói Hooded One → Waypoint → đi đảo tiếp.":
-    "Speak to the Hooded One → Waypoint → go to the next island.",
+    "Return to Ship → go to the next island.",
   "Giết mob tới khi rơi Chapel Key.":
     "Kill mobs until Chapel Key drops.",
   "Nói Hooded One → đi Isle of Kin.":
