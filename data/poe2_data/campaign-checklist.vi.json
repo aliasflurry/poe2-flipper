@@ -25,14 +25,31 @@
           },
           "s1": {
             "text": "Đi vào Clearfell."
+          },
+          "conquerors-forest-outpost": {
+            "text": "Hoàn thành Forest Outpost cùng Varric.",
+            "note": "Dùng Outpost Key để mở kho báu."
+          },
+          "conquerors-corrupted-hamlet": {
+            "text": "Hoàn thành Corrupted Hamlet cùng Varric.",
+            "note": "Dùng Hutch Key để mở kho báu."
+          },
+          "conquerors-threatened-village": {
+            "text": "Phòng thủ Threatened Village cùng Varric.",
+            "note": "Mở các rương thưởng sau khi phòng thủ thành công."
+          },
+          "conquerors-ogham-prison": {
+            "text": "Hoàn thành Ogham Prison cùng Varric.",
+            "note": "Dùng Treasury Key để mở kho báu. Thử thách The General. Phần thưởng A Call to Arms gồm Crimson Copper và Crimson Leather."
+          },
+          "conquerors-crimson-cemetery": {
+            "text": "Hoàn thành Crimson Cemetery cùng Varric.",
+            "note": "Dùng Crypt Key để mở kho báu."
           }
         }
       },
       "act1_z2": {
         "objectives": {
-          "s0": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s3": {
             "text": "Hạ Beira of the Rotten Pack ở phía bắc.",
             "note": "+10% Cold Resistance."
@@ -54,6 +71,10 @@
           },
           "s8": {
             "text": "Đi vào The Grelwood."
+          },
+          "conquerors-rescue": {
+            "text": "Giải cứu lính đánh thuê khỏi xe tù có lính canh rồi nói chuyện với Varric.",
+            "note": "Mở khóa các nhiệm vụ chiến dịch Conquerors of Wraeclast."
           }
         }
       },
@@ -84,6 +105,10 @@
           },
           "s7": {
             "text": "Đi vào The Red Vale."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế có lính canh rồi quay lại gặp Varric tại Clearfell Encampment.",
+            "note": "Tiếp tế cho trận Forest Outpost."
           }
         }
       },
@@ -101,6 +126,10 @@
           },
           "s3": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -139,15 +168,16 @@
       },
       "act1_z8": {
         "objectives": {
-          "s0": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s2": {
             "text": "Hạ Ervig, the Rotted Druid.",
             "note": "Support Gem."
           },
           "s3": {
             "text": "Đi vào Cemetery of the Eternals."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -186,6 +216,14 @@
           },
           "s9": {
             "text": "Ra Hunting Grounds → lấy Waypoint → Teleport về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          },
+          "conquerors-knights-sword": {
+            "text": "Đặt Knight's Sword lên Knight's Grave.",
+            "note": "Orb of Alchemy"
           }
         }
       },
@@ -196,9 +234,6 @@
           },
           "s1": {
             "text": "REVIVAL: The Hooded One hồi sinh khi bạn quay lại town. Từ lúc này chức năng Identify đã có thể sử dụng."
-          },
-          "s2": {
-            "text": "Hoàn thành cơ chế League."
           },
           "s4": {
             "text": "Nói chuyện với Delwyn."
@@ -219,6 +254,10 @@
           },
           "s10": {
             "text": "Teleport tới Freythorn."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -246,6 +285,10 @@
           },
           "s6": {
             "text": "Teleport tới Ogham Farmlands."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -259,7 +302,7 @@
             "text": "Đem Una's Lute về cho Una để nhận thưởng."
           },
           "s2": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Mở khóa Verisium Anvil."
           },
           "s4": {
@@ -268,6 +311,10 @@
           },
           "s5": {
             "text": "Đi vào Ogham Village."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -299,6 +346,10 @@
           },
           "s7": {
             "text": "Đi vào The Manor Ramparts."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -313,6 +364,10 @@
           },
           "s2": {
             "text": "Đi vào Ogham Manor."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -333,6 +388,10 @@
           },
           "s4": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -350,13 +409,35 @@
         }
       },
       "act1_z17": {
-        "objectives": {}
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
       },
       "act1_z18": {
-        "objectives": {}
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          },
+          "conquerors-forged-in-blood": {
+            "text": "Dùng Blood Basin, hạ Sanguar Acolyte và mang Reforging Hammer về cho Varric.",
+            "note": "Crimson Copper và một vũ khí cấp 8."
+          }
+        }
       },
       "act1_z19": {
         "objectives": {}
+      },
+      "act1_z20": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
       }
     }
   },
@@ -380,6 +461,10 @@
           },
           "s4": {
             "text": "Đi vào The Ardura Caravan."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -396,6 +481,26 @@
           },
           "s5": {
             "text": "Đi tới Mawdun Quarry."
+          },
+          "conquerors-bandit-caravan": {
+            "text": "Hoàn thành Bandit Caravan cùng Varric.",
+            "note": "Dùng Bandit Key để mở kho báu."
+          },
+          "conquerors-fortified-gate": {
+            "text": "Hoàn thành Fortified Gate cùng Varric.",
+            "note": "Dùng Gate Key để mở kho báu."
+          },
+          "conquerors-sacred-temple": {
+            "text": "Phòng thủ Sacred Temple cùng Varric.",
+            "note": "Mở các rương thưởng sau khi phòng thủ thành công."
+          },
+          "conquerors-arid-reservoir": {
+            "text": "Hoàn thành Arid Reservoir cùng Varric.",
+            "note": "Dùng Reservoir Key để mở kho báu. Tính vào thử thách The General."
+          },
+          "conquerors-serpent-clan-stronghold": {
+            "text": "Hoàn thành Serpent Clan Stronghold cùng Varric.",
+            "note": "Dùng Serpent Key để mở kho báu."
           }
         }
       },
@@ -407,6 +512,10 @@
           },
           "s1": {
             "text": "Đi vào Mawdun Mine theo checkpoints."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -427,6 +536,10 @@
           },
           "s4": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -461,6 +574,10 @@
           },
           "s5": {
             "text": "Đi lên cầu thang vào The Halani Gates."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -483,6 +600,10 @@
           },
           "s5": {
             "text": "Có thể đẩy tới khu lều chỉ huy để nhặt loot trước khi mở cổng."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -516,13 +637,17 @@
           },
           "s4": {
             "text": "Đi vào The Bone Pits."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act2_z9": {
         "objectives": {
           "s1": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Mở khóa công thức mới."
           },
           "s2": {
@@ -546,6 +671,10 @@
           },
           "s8": {
             "text": "Trên đường đi nhớ loot Effigy tại checkpoint."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -562,7 +691,7 @@
       "act2_z11": {
         "objectives": {
           "s1": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Mở khóa một công thức mới."
           },
           "s2": {
@@ -581,6 +710,10 @@
           },
           "s6": {
             "text": "Đi vào The Lost City."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -596,6 +729,10 @@
           },
           "s2": {
             "text": "Đi vào Buried Shrines."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -611,6 +748,10 @@
           },
           "s2": {
             "text": "Đi vào The Heart of Keth."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -650,6 +791,10 @@
           },
           "s4": {
             "text": "Đi vào The Titan Grotto."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -660,13 +805,17 @@
           },
           "s1": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act2_z17": {
         "objectives": {
           "s1": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Mở khóa Runic Inscriptions."
           },
           "s2": {
@@ -689,6 +838,10 @@
           },
           "s7": {
             "text": "Đi vào Path of Mourning."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -706,6 +859,10 @@
           },
           "s3": {
             "text": "Đi vào The Spires of Deshar."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -723,6 +880,10 @@
           },
           "s3": {
             "text": "Teleport về town → nói Sekhema Asala 2 lần."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -768,6 +929,10 @@
           },
           "s5": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -826,6 +991,10 @@
           },
           "s4": {
             "text": "Đi vào Ziggurat Encampment."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -842,6 +1011,22 @@
           },
           "s3": {
             "text": "Đi Jungle Ruins bằng lối ra phía trên."
+          },
+          "conquerors-imperilled-encampment": {
+            "text": "Phòng thủ Imperilled Encampment cùng Varric.",
+            "note": "Mở các rương thưởng sau khi phòng thủ thành công."
+          },
+          "conquerors-azak-village": {
+            "text": "Hoàn thành Azak Village cùng Varric.",
+            "note": "Dùng Azak Key để mở kho báu. Tính vào thử thách The General."
+          },
+          "conquerors-menacing-ritual-site": {
+            "text": "Hoàn thành Menacing Ritual Site cùng Varric.",
+            "note": "Dùng Ritual Key để mở kho báu."
+          },
+          "conquerors-foreboding-village": {
+            "text": "Hoàn thành Foreboding Village cùng Varric.",
+            "note": "Dùng Cultist's Key để mở kho báu."
           }
         }
       },
@@ -852,12 +1037,6 @@
           },
           "s3": {
             "text": "FATE OF THE VAAL: Jungle Ruins có Vaal Beacon đầu tiên (1/6). Clear pack quanh beacon để kích hoạt crystal."
-          },
-          "s4": {
-            "text": "Hoàn thành cơ chế League."
-          },
-          "s5": {
-            "text": "Hoàn thành cơ chế League."
           },
           "s6": {
             "text": "Fate of the Vaal: hoàn thành Vaal Beacon 1/6."
@@ -876,11 +1055,12 @@
             "text": "Troubled Camp (Gwendolyn Albright).",
             "note": "Chắc chắn nhận được Rare Gloves."
           },
-          "s11": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s12": {
             "text": "Tìm Waypoint gần Venom Crypts → vào The Venom Crypts."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -899,11 +1079,12 @@
           "s3": {
             "text": "Tìm corpse → lấy Orok Poison → tới safe zone A Reprieve."
           },
-          "s5": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s6": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -941,6 +1122,10 @@
           },
           "s5": {
             "text": "Đi vào Chimeral Wetlands."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -961,7 +1146,7 @@
             "note": "Magic Amulet."
           },
           "s4": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Skill Gem Lv9."
           },
           "s5": {
@@ -973,6 +1158,10 @@
           },
           "s7": {
             "text": "Đi vào Jiquani's Machinarium phía sau boss."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1019,6 +1208,10 @@
           },
           "s6": {
             "text": "Mở cửa khác → vào Jiquani's Sanctum."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1047,6 +1240,10 @@
           },
           "s7": {
             "text": "Teleport tới Jungle Ruins."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1090,14 +1287,15 @@
           },
           "s8": {
             "text": "Đi side entrance vào Azak Bog."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act3_z12": {
         "objectives": {
-          "s2": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s3": {
             "text": "Ritual tại Flameskin / Ignagduk's Harvest.",
             "note": "Fire Res + Rarity."
@@ -1109,11 +1307,8 @@
             "text": "Hạ Ignagduk, the Bog Witch → dùng Gemrot Skull.",
             "note": "+30 Spirit + Uncut Spirit Gem Lv10."
           },
-          "s6": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s7": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Mở khóa Unique Verisium Runeforging."
           },
           "s8": {
@@ -1122,6 +1317,10 @@
           },
           "s9": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1148,6 +1347,10 @@
           },
           "s6": {
             "text": "Teleport tới The Molten Vault."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1171,6 +1374,10 @@
           },
           "s5": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1191,6 +1398,10 @@
           },
           "s4": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1213,6 +1424,10 @@
           },
           "s5": {
             "text": "Nói Alva, chờ lore."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1247,6 +1462,10 @@
           },
           "s9": {
             "text": "Đi vào Aggorat."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1266,11 +1485,15 @@
             "note": "+2 Weapon Set Skill Points."
           },
           "s4": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Vaal Orb."
           },
           "s5": {
             "text": "Đi vào The Black Chambers phía trên trái."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1287,6 +1510,10 @@
           },
           "s3": {
             "text": "Teleport  về town."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1322,19 +1549,32 @@
           "s3": {
             "text": "PATCH 0.5: Rog không có chức năng quest ở patch này; việc chọn thuyền/đảo do Makoru xử lý."
           },
-          "s4": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s7": {
             "text": "Nói Makoru trên tàu, chọn điểm đến."
+          },
+          "conquerors-lost-men-ritual-site": {
+            "text": "Hoàn thành Lost Men Ritual Site cùng Varric.",
+            "note": "Dùng Lost Men Key để mở kho báu."
+          },
+          "conquerors-kinfolk-bestiary": {
+            "text": "Hoàn thành Kinfolk Bestiary cùng Varric.",
+            "note": "Dùng Kinfolk Key để mở kho báu."
+          },
+          "conquerors-embattled-tribe": {
+            "text": "Phòng thủ Embattled Tribe cùng Varric.",
+            "note": "Mở các rương thưởng sau khi phòng thủ thành công."
+          },
+          "conquerors-raider-village": {
+            "text": "Hoàn thành Raider Village cùng Varric.",
+            "note": "Dùng Karui Key để mở kho báu. Tính vào thử thách The General."
           }
         }
       },
       "act4_z1": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Thu thập Frayed Map Piece",
+            "note": "Tìm ở gần phía trên bản đồ."
           },
           "s1": {
             "text": "Vào Shark Pit → hạ Great White One.",
@@ -1349,6 +1589,10 @@
           },
           "s4": {
             "text": "Đi vào Singing Caverns."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1361,12 +1605,19 @@
             "text": "Hạ Diamora, Song of Death."
           },
           "s2": {
-            "text": "Nói Hooded One → Waypoint về town."
+            "text": "Dịch chuyển về thị trấn"
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act4_z3": {
         "objectives": {
+          "s2": {
+            "text": "Giao Frayed Map Piece cho Dannig."
+          },
           "s0": {
             "text": "Nói Ange → Shoreline Hideout."
           },
@@ -1379,14 +1630,17 @@
       "act4_z4": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Thu thập Corpse Piece để nhận Ragged Map Piece"
           },
           "s1": {
             "text": "Hạ Scourge of the Skies."
           },
           "s2": {
-            "text": "Nói Hooded One → Waypoint → đi đảo tiếp."
+            "text": "Quay lại tàu → đi đến đảo tiếp theo."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1405,6 +1659,10 @@
           },
           "s3": {
             "text": "Đi vào Solitary Confinement."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1415,14 +1673,17 @@
           },
           "s1": {
             "text": "Nói Hooded One → đi Isle of Kin."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act4_z7": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Tìm Flayed Sailor để lấy Torn Map Piece"
           },
           "s1": {
             "text": "Doomed Mine / Fossilised Formation.",
@@ -1442,6 +1703,10 @@
           },
           "s5": {
             "text": "Đi vào Volcanic Warrens."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1454,8 +1719,15 @@
           "s1": {
             "text": "Hạ Krutog, Lord of Kin tại The Tyrant Throne."
           },
+          "s3": {
+            "text": "Nhấp vào lồng → Nói chuyện với Matiki"
+          },
           "s2": {
             "text": "Waypoint về Kingsmarch."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1480,6 +1752,10 @@
           },
           "s5": {
             "text": "Rương ẩn sau thác nước cho Spirit Gem Lv12."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1497,6 +1773,10 @@
           },
           "s3": {
             "text": "Đi vào Trial of Ancestors."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1507,15 +1787,14 @@
             "note": "+2 Skill Points."
           },
           "s1": {
-            "text": "Waypoint → đi Kedge Bay."
+            "text": "Waypoint → quay lại tàu → đi Kedge Bay."
           }
         }
       },
       "act4_z12": {
         "objectives": {
           "s0": {
-            "text": "Hoàn thành cơ chế League.",
-            "note": "Torn Map Piece (1/4)."
+            "text": "Tìm Dead Man's Chest để lấy Torn Map Piece"
           },
           "s1": {
             "text": "Abandoned Ship.",
@@ -1531,48 +1810,49 @@
           },
           "s4": {
             "text": "Đi vào Journey's End."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act4_z13": {
         "objectives": {
+          "s2": {
+            "text": "Tìm Freya Hartlin đang bị giam trong vòng Karui Totem."
+          },
           "s0": {
-            "text": "Nói Tujen."
+            "text": "Triệu hồi Tujen bên cạnh Freya rồi nói chuyện với ông ấy."
           },
           "s1": {
-            "text": "Hạ Captain Harlin → lấy Verisium."
-          },
-          "s2": {
-            "text": "Nói Freya Hartlin."
+            "text": "Hạ Captain Hartlin rồi nhặt Verisium Ingots."
           },
           "s3": {
-            "text": "Về town → Dannig → lấy Verisium Spikes."
+            "text": "Mang Verisium Ingots đến cho Dannig ở Kingsmarch rồi nhận Verisium Spikes."
           },
           "s4": {
-            "text": "Quay lại Journey's End → Freya."
+            "text": "Quay lại chỗ Freya và dùng Verisium Spikes lên các Karui Totem để giải thoát cô ấy."
           },
           "s5": {
-            "text": "Totem → hạ Omniphobia."
-          },
-          "s6": {
-            "text": "Omniphobia là nguồn +2 Skill Points; Blind Beast ở Isle of Kin giờ chỉ rơi Greater Blank Rune."
+            "text": "Sống sót qua trận Delirium và hạ Omniphobia, Fear Manifest."
           },
           "s7": {
-            "text": "Nói Tujen ở town.",
-            "note": "+2 Skill Points."
+            "text": "Nói chuyện với Tujen ở Kingsmarch để nhận Mist-shrouded Tome và Uncut Skill Gem cấp 13."
+          },
+          "s8": {
+            "text": "Sử dụng Mist-shrouded Tome."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
       "act4_z14": {
         "objectives": {
-          "s2": {
-            "text": "Hoàn thành cơ chế League."
-          },
-          "s3": {
-            "text": "Hoàn thành cơ chế League."
-          },
           "s4": {
-            "text": "Hoàn thành cơ chế League.",
+            "text": "Hoàn thành sự kiện Early Access.",
             "note": "Mở Runesmithing of Knowledge / 13 Ancient Runes."
           }
         }
@@ -1594,6 +1874,10 @@
           },
           "s4": {
             "text": "Mẹo: để Torvian ném đá vào 2 priests phía trên để mở fight."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1608,6 +1892,10 @@
           },
           "s2": {
             "text": "Waypoint Kingsmarch → đi Ngakanu."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1623,6 +1911,10 @@
           },
           "s2": {
             "text": "Đi vào Heart of the Tribe."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
@@ -1637,14 +1929,240 @@
           },
           "s2": {
             "text": "Quay lại nói chuyện với The Hooded One.",
-            "note": "Mở Interludes."
+            "note": "Tiếp tục đến Oriath ở Act 5."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      }
+    }
+  },
+  "act5": {
+    "subtitle": "Phần thưởng Conquerors of Wraeclast tại Oriath. Các khu vực được xếp theo cấp độ.",
+    "areas": {
+      "act5_z0": {
+        "objectives": {
+          "conquerors-enslavement-quarry": {
+            "text": "Hoàn thành Enslavement Quarry cùng Varric.",
+            "note": "Dùng Quarry Key để mở kho báu."
+          },
+          "conquerors-twilight-watchtower": {
+            "text": "Hoàn thành Twilight Watchtower cùng Varric.",
+            "note": "Dùng Watchtower Key để mở kho báu."
+          },
+          "conquerors-garrisoned-estate": {
+            "text": "Hoàn thành Garrisoned Estate cùng Varric.",
+            "note": "Dùng Estate Key để mở kho báu."
+          },
+          "conquerors-heretical-temple": {
+            "text": "Hoàn thành Heretical Temple cùng Varric.",
+            "note": "Dùng Temple Key để mở kho báu. Tính vào thử thách The General."
+          }
+        }
+      },
+      "act5_z1": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z2": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z3": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z4": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z5": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z6": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z7": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z8": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z9": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z10": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z11": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z12": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z13": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z14": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z15": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z16": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z17": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      }
+    }
+  },
+  "act6": {
+    "subtitle": "Các hòm tiếp tế Conquerors of Wraeclast trong Act 6.",
+    "areas": {
+      "act6_z1": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act6_z2": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act6_z3": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act6_z4": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act6_z5": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act6_z6": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act6_z7": {
+        "objectives": {
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       }
     }
   },
   "interlude1": {
-    "subtitle": "Nhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
+    "subtitle": "Lộ trình cũ trước phiên bản 1.0.\nNhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
     "areas": {
       "interlude1_z0": {
         "objectives": {
@@ -1701,7 +2219,7 @@
     }
   },
   "interlude2": {
-    "subtitle": "Nhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
+    "subtitle": "Lộ trình cũ trước phiên bản 1.0.\nNhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
     "areas": {
       "interlude2_z0": {
         "objectives": {
@@ -1764,7 +2282,7 @@
     }
   },
   "interlude3": {
-    "subtitle": "Nhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
+    "subtitle": "Lộ trình cũ trước phiên bản 1.0.\nNhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
     "areas": {
       "interlude3_z0": {
         "objectives": {
@@ -1820,7 +2338,7 @@
             "note": "+2 Skill Points."
           },
           "s15": {
-            "text": "Hoàn thành cơ chế League."
+            "text": "Hoàn thành sự kiện Early Access."
           },
           "s16": {
             "text": "Mở Endgame Atlas / Maps → bắt đầu map đầu tiên (Lv58–60).",

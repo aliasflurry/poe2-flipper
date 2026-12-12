@@ -48,9 +48,9 @@ export const HAND = {
   "Giao Shark Fin cho Kaimana để hoàn thành Tribal Medicine; nhận lựa chọn Uncut Gem Lv11 (Skill/Spirit/Support) + Tukuama blessing vĩnh viễn.":
     "Turn in Shark Fin to Kaimana to finish Tribal Medicine; receive a choice Uncut Gem Lv11 (Skill/Spirit/Support) + permanent Tukuama blessing.",
   "Nói Hooded One → Waypoint về town.":
-    "Speak to the Hooded One → Waypoint back to town.",
+    "Teleport back to town",
   "Nói Hooded One → Waypoint → đi đảo tiếp.":
-    "Speak to the Hooded One → Waypoint → go to the next island.",
+    "Return to Ship → go to the next island.",
   "Giết mob tới khi rơi Chapel Key.":
     "Kill mobs until Chapel Key drops.",
   "Nói Hooded One → đi Isle of Kin.":
@@ -78,9 +78,9 @@ export const HAND = {
   "Chọn +5% Fire/Cold/Lightning Resistance (khuyên dùng) hoặc +5 Str/Dex/Int.":
     "Choose +5% Fire/Cold/Lightning Resistance (recommended) or +5 Str/Dex/Int.",
   "Waypoint → đi Kedge Bay.":
-    "Waypoint → go to Kedge Bay.",
+    "Waypoint → Return to Ship → go to Kedge Bay.",
   "Về town → Dannig → lấy Verisium Spikes.":
-    "Return to town → Dannig → take Verisium Spikes.",
+    "Bring the ingots to Dannig in Kingsmarch and take the Verisium Spikes.",
   "Omniphobia là nguồn +2 Skill Points; Blind Beast ở Isle of Kin giờ chỉ rơi Greater Blank Rune.":
     "Omniphobia is the +2 Skill Points source; Blind Beast on Isle of Kin now only drops a Greater Blank Rune.",
   "Missionari Lorandis → đi theo → phá shield.":
