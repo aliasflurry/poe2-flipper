@@ -50,6 +50,10 @@
       },
       "act1_z2": {
         "objectives": {
+          "conquerors-rescue": {
+            "text": "Giải cứu lính đánh thuê khỏi xe tù có lính canh rồi nói chuyện với Varric.",
+            "note": "Mở khóa các nhiệm vụ chiến dịch Conquerors of Wraeclast."
+          },
           "s3": {
             "text": "Hạ Beira of the Rotten Pack ở phía bắc.",
             "note": "+10% Cold Resistance."
@@ -71,10 +75,6 @@
           },
           "s8": {
             "text": "Đi vào The Grelwood."
-          },
-          "conquerors-rescue": {
-            "text": "Giải cứu lính đánh thuê khỏi xe tù có lính canh rồi nói chuyện với Varric.",
-            "note": "Mở khóa các nhiệm vụ chiến dịch Conquerors of Wraeclast."
           }
         }
       },
@@ -152,24 +152,17 @@
             "text": "Nói chuyện với Una."
           },
           "s2": {
-            "text": "Teleport  về town."
-          }
-        }
-      },
-      "act1_z7": {
-        "objectives": {
-          "s0": {
-            "text": "Nói chuyện với Una."
-          },
-          "s1": {
-            "text": "Teleport tới Grim Tangle."
+            "text": "Giải cứu The Hooded One tại Tree of Souls rồi vào Grim Tangle."
           }
         }
       },
       "act1_z8": {
         "objectives": {
+          "summon-una": {
+            "text": "Triệu hồi Una trong Grim Tangle sau khi giải cứu The Hooded One."
+          },
           "s2": {
-            "text": "Hạ Ervig, the Rotted Druid.",
+            "text": "Hạ Ervig, the Rotten Druid.",
             "note": "Support Gem."
           },
           "s3": {
@@ -230,10 +223,10 @@
       "act1_z10": {
         "objectives": {
           "s0": {
-            "text": "Nói chuyện Finn, Una và The Hooded One ở town trước khi đi; Hooded One được hồi sinh và mở Identify."
+            "text": "Về Clearfell Encampment và nói chuyện với The Hooded One sau khi ông hồi phục để mở chức năng nhận diện vật phẩm."
           },
           "s1": {
-            "text": "REVIVAL: The Hooded One hồi sinh khi bạn quay lại town. Từ lúc này chức năng Identify đã có thể sử dụng."
+            "text": "Nói chuyện với Renly sau khi The Hooded One hồi phục để bắt đầu Finding the Forge."
           },
           "s4": {
             "text": "Nói chuyện với Delwyn."
@@ -295,15 +288,10 @@
       "act1_z12": {
         "objectives": {
           "s0": {
-            "text": "Tìm Una's Lute Box trong căn nhà gần checkpoint.",
-            "note": "Una's Lute +2 Weapon Set Skill Points."
+            "text": "Lấy Una's Lute trong hộp ở nhà nông trại gần checkpoint."
           },
           "s1": {
-            "text": "Đem Una's Lute về cho Una để nhận thưởng."
-          },
-          "s2": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Mở khóa Verisium Anvil."
+            "text": "Mang đàn về cho Una ở Clearfell Encampment rồi dùng Book of Specialisation."
           },
           "s4": {
             "text": "Có chó Rare trong vòng tròn trên cánh đồng.",
@@ -321,8 +309,8 @@
       "act1_z13": {
         "objectives": {
           "s0": {
-            "text": "(Nhân vật đầu tiên) Lấy Smithing Tools trong nhà.",
-            "note": "Mở Salvage Bench."
+            "text": "Mang Smithing Tools từ xưởng về cho Renly.",
+            "note": "Mở khóa Salvage Bench."
           },
           "s1": {
             "text": "Đi theo con đường/luồng nước dẫn vào trong là cách dễ nhất để tới khu nhà có Smithing Tools."
@@ -343,6 +331,9 @@
           },
           "s6": {
             "text": "Lên lầu → gạt Lever → nói chuyện với Leitis."
+          },
+          "leitis-reward": {
+            "text": "Nói chuyện với Leitis ở Clearfell Encampment sau khi giải cứu cô ấy."
           },
           "s7": {
             "text": "Đi vào The Manor Ramparts."
@@ -378,7 +369,7 @@
             "note": "+20 Maximum Life."
           },
           "s1": {
-            "text": "Sau Candlemass, tiếp tục đi sâu xuống các tầng dưới để tìm Geonor. Trong Manor có vài đoạn đường vòng nên ưu tiên bám theo hướng đi xuống."
+            "text": "Tiếp tục xuống các tầng dưới của dinh thự để gặp Count Geonor."
           },
           "s2": {
             "text": "Geonor: ở phase 2 ưu tiên né các đợt sát thương/cơ chế trước; đừng cố đứng yên DPS khi vùng nguy hiểm đang phủ sàn."
@@ -556,17 +547,14 @@
       "act2_z5": {
         "objectives": {
           "s0": {
-            "text": "PATCH 0.5 PATHING: sau khi cứu Risu, không cần quay qua Halani Gates để vào Traitor's Passage nữa; route hiện tại đã dùng đường tắt mới."
+            "text": "Sau khi giải cứu Risu, dùng tuyến đường của đoàn lữ hành để đến Traitor's Passage."
           },
           "s1": {
             "text": "Tương tác Ancient Seal door + Runic Seals."
           },
           "s2": {
-            "text": "Hạ Balbala, the Traitor.",
-            "note": "Djinn Barya + Uncut Skill Gem Lv6. Có thể bỏ qua và lấy Barya Lv28 ở Deshar."
-          },
-          "s3": {
-            "text": "Đa số build có thể bỏ Balbala lúc này; lấy Djinn Barya dự phòng từ 2 con Vulture ở Deshar sẽ dễ hơn và cho trial Lv28 tốt hơn."
+            "text": "Mở phong ấn và hạ Balbala để lấy Balbala's Barya.",
+            "note": "Mở Trial of the Sekhemas."
           },
           "s4": {
             "text": "Bell Chest nằm ở ngõ cụt.",
@@ -613,7 +601,7 @@
             "text": "Nói chuyện Shambrin, Zarka, Sekhema Asala."
           },
           "s1": {
-            "text": "Đi Trial of Sekhemas → lấy Waypoint, để làm sau ở Lv28."
+            "text": "Mở waypoint của Trial of the Sekhemas."
           },
           "s2": {
             "text": "Teleport về → đi Mastodon Badlands."
@@ -623,7 +611,10 @@
       "act2_z8": {
         "objectives": {
           "s0": {
-            "text": "PATCH 0.5 PATHING: tìm các vết nứt trên mặt đất và đi theo chúng để tới Lightless Passage / Well of Souls."
+            "text": "Đi theo các vết nứt trên mặt đất đến Lightless Passage và Well of Souls."
+          },
+          "well-of-souls": {
+            "text": "Nói chuyện với Lurking Creature và Sin tại Well of Souls."
           },
           "s1": {
             "text": "Nên làm zone này TRƯỚC Keth để Kabala rơi gem Lv7."
@@ -631,9 +622,6 @@
           "s2": {
             "text": "Shrine of Bones nằm gần Checkpoint.",
             "note": "Support Gem Lv2."
-          },
-          "s3": {
-            "text": "NÊN CHẠY KHU NÀY TRƯỚC KETH để đẩy level Keth lên; Kabala sẽ rơi gem Lv7, hữu ích cho mọi class."
           },
           "s4": {
             "text": "Đi vào The Bone Pits."
@@ -646,10 +634,6 @@
       },
       "act2_z9": {
         "objectives": {
-          "s1": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Mở khóa công thức mới."
-          },
           "s2": {
             "text": "Loot Effigy tại checkpoint."
           },
@@ -669,9 +653,6 @@
           "s7": {
             "text": "Teleport  về town."
           },
-          "s8": {
-            "text": "Trên đường đi nhớ loot Effigy tại checkpoint."
-          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -690,10 +671,6 @@
       },
       "act2_z11": {
         "objectives": {
-          "s1": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Mở khóa một công thức mới."
-          },
           "s2": {
             "text": "Giết snake tới khi rơi Kabala Clan Relic."
           },
@@ -702,11 +679,7 @@
             "note": "Magic Amulet."
           },
           "s4": {
-            "text": "Hạ Kabala, Constrictor Queen tại Venom Pit.",
-            "note": "+2 Weapon Set Skill Points; nếu làm Mastodon trước sẽ rơi Skill Gem Lv7."
-          },
-          "s5": {
-            "text": "Nếu đã làm Mastodon Badlands trước, Kabala sẽ rơi Skill Gem Lv7."
+            "text": "Hạ Kabala, Constrictor Queen ở Venom Pit rồi dùng Book of Specialisation."
           },
           "s6": {
             "text": "Đi vào The Lost City."
@@ -806,6 +779,9 @@
           "s1": {
             "text": "Teleport  về town."
           },
+          "horn-of-the-vastiri": {
+            "text": "Nhờ Zarka làm Horn of the Vastiri rồi thổi tù và ở đầu đoàn lữ hành tại Traitor's Passage để mở đường đến Deshar."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -814,23 +790,14 @@
       },
       "act2_z17": {
         "objectives": {
-          "s1": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Mở khóa Runic Inscriptions."
-          },
           "s2": {
-            "text": "Tìm Fallen Dekhara gần tower.",
-            "note": "+2 Weapon Set Skill Points."
+            "text": "Tìm thi thể Lailuma có tên Fallen Dekhara dưới chân tháp và lấy Final Letter."
           },
           "s3": {
-            "text": "Lấy Letter từ Lihl Lima → giao Shambrin ở town."
+            "text": "Giao Final Letter cho Shambrin tại Ardura Caravan rồi dùng Book of Specialisation."
           },
           "s4": {
-            "text": "Hạ 2 Vultures ở side area.",
-            "note": "Backup Djinn Barya Lv28 — đường Ascendancy dễ hơn Balbala."
-          },
-          "s5": {
-            "text": "Đây là đường Ascendancy dễ: Djinn Barya Lv28 từ Vulture thường dễ hơn nhiều so với Balbala."
+            "text": "Hạ Hunin, Storm Caller và Mugin, Frost Bringer để lấy Djinn Barya."
           },
           "s6": {
             "text": "The Unremembered nằm gần Checkpoint.",
@@ -890,7 +857,7 @@
       "act2_z20": {
         "objectives": {
           "s1": {
-            "text": "Làm ở khoảng Lv28; khi vào chọn thủ công Djinn Barya Lv28 lấy từ Deshar, không dùng Barya Lv22 mặc định."
+            "text": "Dùng Balbala's Barya để bắt đầu Trial of the Sekhemas."
           },
           "s2": {
             "text": "Ưu tiên phòng Trial: Ritual > Chalice > Hourglass > Gauntlet. Hourglass: giết rare để giảm timer; Chalice: chỉ tới vị trí rare."
@@ -899,14 +866,8 @@
             "text": "Ưu tiên phòng: Ritual > Chalice > Hourglass > Gauntlet."
           },
           "s4": {
-            "text": "Hoàn thành Trial.",
-            "note": "Ascendancy đầu tiên."
-          },
-          "s5": {
-            "text": "Smith of Kitava: nên cất sẵn white chest trước khi ascend."
-          },
-          "s6": {
-            "text": "Smith of Kitava (Warrior): nên cất sẵn một white chest piece trước khi ascend vì ascendancy này có thể khiến bạn không dùng được magic/rare chest."
+            "text": "Hạ Rattlecage, the Earthbreaker rồi dùng Altar of Ascendancy.",
+            "note": "Rattlecage rơi Spirit Gem khi bị hạ lần đầu."
           }
         }
       },
@@ -918,14 +879,8 @@
           "s1": {
             "text": "Hạ Jamanra, the Abomination — boss cuối Act 2."
           },
-          "s2": {
-            "text": "PATCH 0.5 PATHING: khu Dreadnought thứ hai đã bị bỏ; Jamanra, the Abomination giờ được đánh trực tiếp trong The Dreadnought."
-          },
           "s3": {
             "text": "Jamanra, the Abomination bắt đầu trong trạng thái armor-broken; burst physical lớn có thể stun boss trước phase lightning fence."
-          },
-          "s4": {
-            "text": "Patch 0.5: khu Dreadnought thứ hai đã bị bỏ; Jamanra, the Abomination đánh trực tiếp tại đây."
           },
           "s5": {
             "text": "Teleport  về town."
@@ -1032,9 +987,6 @@
       },
       "act3_z2": {
         "objectives": {
-          "s0": {
-            "text": "PATCH 0.5 PATHING: các explorer camp giờ chỉ hướng tới khu kế tiếp và destination được hiện trên minimap; giảm rất nhiều thời gian mò đường."
-          },
           "s3": {
             "text": "FATE OF THE VAAL: Jungle Ruins có Vaal Beacon đầu tiên (1/6). Clear pack quanh beacon để kích hoạt crystal."
           },
@@ -1105,7 +1057,7 @@
       "act3_z5": {
         "objectives": {
           "s0": {
-            "text": "PATCH 0.5 ROUTING: hiện tại vào Infested Barrens từ Jungle Ruins; transition vẫn có thể thay đổi theo live build."
+            "text": "Vào Infested Barrens từ Jungle Ruins."
           },
           "s1": {
             "text": "FATE OF THE VAAL: Vaal Beacon thứ 3/6 nằm ở đây."
@@ -1145,16 +1097,11 @@
             "text": "Toxic Bloom / Noxious Behemoth.",
             "note": "Magic Amulet."
           },
-          "s4": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Skill Gem Lv9."
-          },
           "s5": {
-            "text": "Vào Temple of Chaos → mở Waypoint → quay lại.",
-            "note": "Mở đường Second Ascendancy."
+            "text": "Mở waypoint của Temple of Chaos."
           },
           "s6": {
-            "text": "Hạ Xyclucian, the Chimera → lấy Inscribed Ultimatum."
+            "text": "Hạ Xyclucian, the Chimera rồi nhặt Chimeral Inscribed Ultimatum."
           },
           "s7": {
             "text": "Đi vào Jiquani's Machinarium phía sau boss."
@@ -1168,20 +1115,14 @@
       "act3_z7": {
         "objectives": {
           "s0": {
-            "text": "Dùng Inscribed Ultimatum tại cửa Trial."
+            "text": "Dùng Chimeral Inscribed Ultimatum để vào Trial of Chaos."
           },
           "s1": {
             "text": "Chọn mod thuận lợi; tránh lightning runes nếu Lightning Res thấp."
           },
-          "s2": {
-            "text": "Soul Core skip: dodge roll giữa slam và twist của animation đặt core để duplicate core vào socket."
-          },
           "s3": {
-            "text": "Hoàn thành Trial.",
-            "note": "Ascendancy thứ hai."
-          },
-          "s4": {
-            "text": "SOUL CORE SKIP: dodge roll đúng lúc giữa slam và animation đặt core có thể nhân core vào các socket."
+            "text": "Hoàn thành Trial of Chaos rồi dùng Altar of Ascendancy.",
+            "note": "Nhận hai điểm Ascendancy tiếp theo nếu nhân vật chưa hoàn thành bậc thử thách này."
           }
         }
       },
@@ -1203,7 +1144,7 @@
             "text": "Lấy các Small Soul Cores còn lại (4 tổng cộng): 1 mở Sanctum, 2 cho Blackjaw/secret loot."
           },
           "s5": {
-            "text": "Mở cửa Blackjaw → hạ Blackjaw, the Remnant → dùng Flame Core.",
+            "text": "Mở cửa Blackjaw, hạ Blackjaw, the Remnant rồi dùng Flame Core.",
             "note": "+10% Fire Resistance."
           },
           "s6": {
@@ -1249,9 +1190,6 @@
       },
       "act3_z10": {
         "objectives": {
-          "s0": {
-            "text": "PATCH 0.5 ROUTING: sau Sanctum quay lại Jungle Ruins, dùng Large Soul Core trên Stone Altar để làm lộ lối vào Matlan Waterways."
-          },
           "s1": {
             "text": "Dùng Large Soul Core trên Stone Altar để làm xuất hiện lối vào Matlan Waterways."
           },
@@ -1267,16 +1205,10 @@
             "note": "Rare Weapon + Blacksmith's Whetstone."
           },
           "s1": {
-            "text": "Đi qua các pressure pads (6–8 mỗi layout), tự kích hoạt khi chạm."
-          },
-          "s2": {
-            "text": "PATCH 0.5 QoL: lever đã thành pressure pad đi qua là kích hoạt; đoạn canal cuối đã drain sẵn, không cần portal-skip cũ."
+            "text": "Kích hoạt các bàn đạp dọc đường rồi kéo Canal Lever ở cuối khu vực."
           },
           "s3": {
             "text": "Fate of the Vaal: Vaal Beacon thứ 6/6 nằm ở đây. Kích hoạt để mở cổng vào Vaal Ruins rồi vào ngay vì lối vào có thể biến mất."
-          },
-          "s4": {
-            "text": "Đi tới cuối zone; phần canal cuối đã được drain sẵn trong 0.5."
           },
           "s5": {
             "text": "Fate of the Vaal: Vaal Beacon 6/6. Hoàn tất để mở cổng vào Vaal Ruins."
@@ -1307,13 +1239,8 @@
             "text": "Hạ Ignagduk, the Bog Witch → dùng Gemrot Skull.",
             "note": "+30 Spirit + Uncut Spirit Gem Lv10."
           },
-          "s7": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Mở khóa Unique Verisium Runeforging."
-          },
           "s8": {
-            "text": "Trả Ignagduk's Ghastly Spear cho Servi ở town.",
-            "note": "Chọn 1 trong 5 Charm."
+            "text": "Mang Ignagduk's Ghastly Spear về cho Servi trong thị trấn."
           },
           "s9": {
             "text": "Teleport  về town."
@@ -1357,17 +1284,13 @@
       "act3_z14": {
         "objectives": {
           "s0": {
-            "text": "(Nhân vật đầu tiên) Hạ Mektul, the Forgemaster.",
-            "note": "Reforging Bench + Uncut Skill Gem Lv10 + Artificer's Orb."
-          },
-          "s1": {
-            "text": "Trả Hammer of Kamasa cho Oswald để mở Reforging Bench; alt character có thể bỏ."
+            "text": "Hạ Mektul, the Forgemaster rồi nhặt Hammer of Kamasa."
           },
           "s2": {
             "text": "Mektul có khoảng 4 phút trước khi molten flood tràn; nên overlevel nhẹ và có Fire Resistance."
           },
           "s3": {
-            "text": "Đem Hammer of Kamasa về Oswald để mở Reforging Bench."
+            "text": "Mang Hammer of Kamasa về cho Oswald ở Ziggurat Encampment."
           },
           "s4": {
             "text": "Đưa Frost Cores đến Stone Altars để dọn chỗ Molten Flow chặn đường → mở Gold Chests."
@@ -1484,10 +1407,6 @@
             "text": "Đặt Sacrificial Heart → đâm bằng Dagger.",
             "note": "+2 Weapon Set Skill Points."
           },
-          "s4": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Vaal Orb."
-          },
           "s5": {
             "text": "Đi vào The Black Chambers phía trên trái."
           },
@@ -1504,9 +1423,6 @@
           },
           "s1": {
             "text": "Boss có 3 phase: caster → Doryani's Triumph khi dưới 50% → airborne. Chuẩn bị defensive buff trước phase mech."
-          },
-          "s2": {
-            "text": "Chờ loot khoảng 30 giây."
           },
           "s3": {
             "text": "Teleport  về town."
@@ -1547,10 +1463,17 @@
             "text": "Nói Tujen → nhận quest."
           },
           "s3": {
-            "text": "PATCH 0.5: Rog không có chức năng quest ở patch này; việc chọn thuyền/đảo do Makoru xử lý."
+            "text": "Nhận Boat Charter từ Rog rồi giao cho Makoru."
           },
           "s7": {
             "text": "Nói Makoru trên tàu, chọn điểm đến."
+          },
+          "weapon-piece-plan": {
+            "text": "Kiểm tra dấu vị trí Matiki và các mảnh vũ khí trên World Map trước khi chọn đảo."
+          },
+          "runeseeker": {
+            "text": "Bắt đầu The Runeseeker ở Kingsmarch nếu muốn mở khóa Verisium Anvil.",
+            "note": "Nhiệm vụ Act 4 này có trong chiến dịch chính."
           },
           "conquerors-lost-men-ritual-site": {
             "text": "Hoàn thành Lost Men Ritual Site cùng Varric.",
@@ -1577,11 +1500,11 @@
             "note": "Tìm ở gần phía trên bản đồ."
           },
           "s1": {
-            "text": "Vào Shark Pit → hạ Great White One.",
-            "note": "Shark Fin; giao Kaimana để hoàn thành Tribal Medicine, nhận Uncut Gem Lv11 lựa chọn + permanent Tukuama blessing."
+            "text": "Vào Shark Pit, hạ Great White One rồi nhặt Shark Fin."
           },
           "s2": {
-            "text": "Giao Shark Fin cho Kaimana để hoàn thành Tribal Medicine; nhận lựa chọn Uncut Gem Lv11 (Skill/Spirit/Support) + Tukuama blessing vĩnh viễn."
+            "text": "Giao Shark Fin cho Kaimana để hoàn thành Tribal Medicine rồi dùng Lesson đã chọn.",
+            "note": "Gặp Kaimana ở Ngakanu hoặc tại Kingsmarch sau khi hạ Tavakai. Chọn Kaom's Lesson hoặc Rakiata's Lesson."
           },
           "s3": {
             "text": "Vào Crabshell Cavern → hạ Clawcrunch.",
@@ -1603,6 +1526,9 @@
           },
           "s1": {
             "text": "Hạ Diamora, Song of Death."
+          },
+          "weapon-piece": {
+            "text": "Nếu nhiệm vụ đánh dấu mảnh vũ khí ở đây, triệu hồi The Hooded One để ông ấy thu thập mảnh đó."
           },
           "s2": {
             "text": "Dịch chuyển về thị trấn"
@@ -1635,6 +1561,9 @@
           "s1": {
             "text": "Hạ Scourge of the Skies."
           },
+          "weapon-piece": {
+            "text": "Nếu nhiệm vụ đánh dấu mảnh vũ khí ở đây, triệu hồi The Hooded One để ông ấy thu thập mảnh đó."
+          },
           "s2": {
             "text": "Quay lại tàu → đi đến đảo tiếp theo."
           },
@@ -1654,8 +1583,8 @@
             "note": "Jewel + Blackstone hoặc vật phẩm rơi."
           },
           "s2": {
-            "text": "Mở Chapel → hạ Forael → dùng Goddess of Justice.",
-            "note": "Chọn Flask."
+            "text": "Dùng Chapel Key, hạ Forael rồi tương tác với Goddess of Justice.",
+            "note": "Chọn tăng 30% lượng Hồi Máu hoặc Mana từ bình. Có thể đổi lựa chọn tại tượng."
           },
           "s3": {
             "text": "Đi vào Solitary Confinement."
@@ -1670,6 +1599,9 @@
         "objectives": {
           "s0": {
             "text": "Hạ The Prisoner."
+          },
+          "weapon-piece": {
+            "text": "Nếu nhiệm vụ đánh dấu mảnh vũ khí ở đây, triệu hồi The Hooded One để ông ấy thu thập mảnh đó."
           },
           "s1": {
             "text": "Nói Hooded One → đi Isle of Kin."
@@ -1698,8 +1630,8 @@
             "note": "Chắc chắn nhận được Tier 4 Support Gem."
           },
           "s4": {
-            "text": "Vào Primal Arena → hạ Blind Beast.",
-            "note": "Greater Blank Rune."
+            "text": "Hạ Blind Beast trong Primal Arena rồi uống Sulphite Potion.",
+            "note": "Uống bình để nhận +10% Kháng Sét. Trận đấu còn có Greater Blank Rune và Uncut Skill Gem cấp 12."
           },
           "s5": {
             "text": "Đi vào Volcanic Warrens."
@@ -1720,7 +1652,10 @@
             "text": "Hạ Krutog, Lord of Kin tại The Tyrant Throne."
           },
           "s3": {
-            "text": "Nhấp vào lồng → Nói chuyện với Matiki"
+            "text": "Nếu Matiki ở đảo này, mở lồng rồi nói chuyện với ông ấy."
+          },
+          "weapon-piece": {
+            "text": "Nếu nhiệm vụ đánh dấu mảnh vũ khí ở đây, triệu hồi The Hooded One để ông ấy thu thập mảnh đó."
           },
           "s2": {
             "text": "Waypoint về Kingsmarch."
@@ -1734,7 +1669,7 @@
       "act4_z9": {
         "objectives": {
           "s0": {
-            "text": "Nói Matiki tại cái giếng, click giếng."
+            "text": "Nói chuyện với Matiki tại Well of Passing rồi tương tác với giếng."
           },
           "s1": {
             "text": "Rương nằm sau thác nước.",
@@ -1765,11 +1700,11 @@
             "text": "TATTOO: đa số build nên chọn +5% Fire/Cold/Lightning Resistance; +5 Str/Dex/Int chỉ nên lấy khi thiếu stat threshold."
           },
           "s1": {
-            "text": "Trial of Ngakanu: hoàn thành 3 tests dạng clover-leaf, lấy Tattoo.",
-            "note": "Chọn +5% Fire/Cold/Lightning Resistance (khuyên dùng) hoặc +5 Str/Dex/Int."
+            "text": "Hoàn thành các thử thách của Tawhoa, Tasalio và Ngamahu rồi dùng một hình xăm từ mỗi thử thách.",
+            "note": "Tawhoa: +5% Kháng Sét hoặc +5 Khéo léo. Tasalio: +5% Kháng Lạnh hoặc +5 Trí tuệ. Ngamahu: +5% Kháng Lửa hoặc +5 Sức mạnh."
           },
           "s2": {
-            "text": "Hạ Yama the White."
+            "text": "Hạ Yama the White rồi nhặt Silver Coin."
           },
           "s3": {
             "text": "Đi vào Trial of Ancestors."
@@ -1783,8 +1718,7 @@
       "act4_z11": {
         "objectives": {
           "s0": {
-            "text": "Nói Navali & Hinekora.",
-            "note": "+2 Skill Points."
+            "text": "Nói chuyện với Navali và Hinekora rồi dùng Tattoo of Hinekora."
           },
           "s1": {
             "text": "Waypoint → quay lại tàu → đi Kedge Bay."
@@ -1794,7 +1728,7 @@
       "act4_z12": {
         "objectives": {
           "s0": {
-            "text": "Tìm Dead Man's Chest để lấy Torn Map Piece"
+            "text": "Tìm Dead Man's Chest để lấy Ripped Map Piece."
           },
           "s1": {
             "text": "Abandoned Ship.",
@@ -1852,13 +1786,21 @@
       "act4_z14": {
         "objectives": {
           "s4": {
-            "text": "Hoàn thành sự kiện Early Access.",
-            "note": "Mở Runesmithing of Knowledge / 13 Ancient Runes."
+            "text": "Giao đủ bốn mảnh bản đồ tại Kingsmarch rồi đi cùng Makoru đến Plunder's Point."
+          },
+          "expedition": {
+            "text": "Triệu hồi Dannig tại điểm Expedition rồi hoàn thành trận đấu."
+          },
+          "deserted-post": {
+            "text": "Đến Deserted Post và hoàn thành The Runeseeker."
           }
         }
       },
       "act4_z15": {
         "objectives": {
+          "before-arastas": {
+            "text": "Sau khi có ba mảnh vũ khí, nói chuyện với The Hooded One và Makoru tại Kingsmarch để mở đường đến Arastas."
+          },
           "s0": {
             "text": "Missionari Lorandis → đi theo → phá shield."
           },
@@ -1928,8 +1870,8 @@
             "text": "Hạ Tavakai — boss cuối Act 4 → nói chuyện với hắn."
           },
           "s2": {
-            "text": "Quay lại nói chuyện với The Hooded One.",
-            "note": "Tiếp tục đến Oriath ở Act 5."
+            "text": "Về Kingsmarch, nói chuyện với The Hooded One rồi đi thuyền đến Oriath Harbour.",
+            "note": "Bắt đầu Act 5."
           },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
@@ -1940,10 +1882,30 @@
     }
   },
   "act5": {
-    "subtitle": "Phần thưởng Conquerors of Wraeclast tại Oriath. Các khu vực được xếp theo cấp độ.",
+    "subtitle": "Tiến qua Oriath và mở Sea Gate.",
     "areas": {
+      "act5_z1": {
+        "objectives": {
+          "free-cedrus": {
+            "text": "Nói chuyện với The Hooded One rồi giải cứu Cedrus tại City Walls."
+          },
+          "odyg": {
+            "text": "Hạ Odyg, the Watch Sergeant rồi theo Cedrus vào The Hideaway."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
       "act5_z0": {
         "objectives": {
+          "infiltrate-oriath": {
+            "text": "Nói chuyện với Cedrus và The Hooded One rồi đến Slums of Theopolis."
+          },
+          "restoring-the-supply": {
+            "text": "Hỏi Elwynian về giếng để bắt đầu Restoring the Supply."
+          },
           "conquerors-enslavement-quarry": {
             "text": "Hoàn thành Enslavement Quarry cùng Varric.",
             "note": "Dùng Quarry Key để mở kho báu."
@@ -1962,16 +1924,14 @@
           }
         }
       },
-      "act5_z1": {
-        "objectives": {
-          "conquerors-supplies": {
-            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
-          }
-        }
-      },
       "act5_z2": {
         "objectives": {
+          "ursea": {
+            "text": "Hạ Ursea, Matron of the Slumborn."
+          },
+          "enter-cisterns": {
+            "text": "Tìm lối vào The Cisterns."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -1980,6 +1940,15 @@
       },
       "act5_z3": {
         "objectives": {
+          "vermin-lord": {
+            "text": "Hạ The Vermin Lord rồi tìm đường đến Plaza of Patrons."
+          },
+          "restore-waterwheel": {
+            "text": "Phá các tổ gián đang chặn Waterwheel."
+          },
+          "mysterious-vial": {
+            "text": "Về The Hideaway gặp Elwynian rồi uống Mysterious Vial."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -1988,6 +1957,12 @@
       },
       "act5_z4": {
         "objectives": {
+          "profane-colossus": {
+            "text": "Hạ The Profane Colossus rồi tìm lối vào Eternal Pantheon."
+          },
+          "dear-veronica": {
+            "text": "Triệu hồi Cedrus để bắt đầu Dear Veronica rồi tìm lối vào The Grand Arena."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -1996,6 +1971,12 @@
       },
       "act5_z5": {
         "objectives": {
+          "thrax": {
+            "text": "Hạ Thrax, Cyclops of Trarthus rồi nhặt Veronica."
+          },
+          "veronica-hand-in": {
+            "text": "Mang Veronica về cho Cedrus và Elwynian tại The Hideaway rồi dùng Book of Specialisation."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2004,6 +1985,12 @@
       },
       "act5_z6": {
         "objectives": {
+          "phanos": {
+            "text": "Hạ Phanos, Last Disciple of Auria trong ngôi đền bỏ hoang."
+          },
+          "temple-of-innocence": {
+            "text": "Tìm Temple of Innocence, triệu hồi Cedrus và The Hooded One rồi nói chuyện với Innocence."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2012,22 +1999,12 @@
       },
       "act5_z7": {
         "objectives": {
-          "conquerors-supplies": {
-            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
-          }
-        }
-      },
-      "act5_z8": {
-        "objectives": {
-          "conquerors-supplies": {
-            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
-            "note": "Tiếp tế cho các nhiệm vụ của Varric."
-          }
-        }
-      },
-      "act5_z9": {
-        "objectives": {
+          "caelus": {
+            "text": "Hạ Caelus, Blighted Knight rồi tìm đường đến Gardens of Cecilia."
+          },
+          "crypt-entrance": {
+            "text": "Tìm lối vào Blighted Crypt để làm The Blighted."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2036,22 +2013,43 @@
       },
       "act5_z10": {
         "objectives": {
+          "heart-of-the-blight": {
+            "text": "Triệu hồi Elwynian, phá Heart of the Blight rồi hạ Blighted Revulsion."
+          },
+          "gemcrust-skull": {
+            "text": "Nhặt rồi dùng Gemcrust Skull."
+          },
+          "blighted-hand-in": {
+            "text": "Về The Hideaway gặp Elwynian để nhận thưởng."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
-      "act5_z11": {
+      "act5_z8": {
         "objectives": {
+          "anatolia": {
+            "text": "Tìm và hạ Anatolia, the Dawn Artist."
+          },
+          "enter-fallen-estates": {
+            "text": "Băng qua khu vườn để đến Fallen Estates."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
       },
-      "act5_z12": {
+      "act5_z9": {
         "objectives": {
+          "high-templar-gate": {
+            "text": "Tại cổng dinh thự, triệu hồi Cedrus và Elwynian rồi vào Estate of the High Templar."
+          },
+          "den-of-pleasure-entrance": {
+            "text": "Tìm lối phụ đến Den of Pleasure."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2060,6 +2058,40 @@
       },
       "act5_z13": {
         "objectives": {
+          "armando": {
+            "text": "Hạ Armando, the Showman tại Theater of Flesh rồi dùng Book of Specialisation."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z11": {
+        "objectives": {
+          "dining-hall-busts": {
+            "text": "Nói chuyện với Elwynian, thu thập bốn tượng bán thân rồi đặt lên các bệ trong Dining Hall."
+          },
+          "siro": {
+            "text": "Hạ Siro, the Tortured Beast rồi vào The Undercroft."
+          },
+          "conquerors-supplies": {
+            "text": "Mở hòm tiếp tế Conquerors có lính canh.",
+            "note": "Tiếp tế cho các nhiệm vụ của Varric."
+          }
+        }
+      },
+      "act5_z12": {
+        "objectives": {
+          "rafe": {
+            "text": "Nói chuyện với Rafe tại Makeshift Prison để bắt đầu The Rat Eater."
+          },
+          "rafe-leads": {
+            "text": "Đi theo manh mối của Rafe tại Blighted Crypt, Den of Pleasure và The Cisterns."
+          },
+          "cradle-entrance": {
+            "text": "Tìm lối vào Cradle of the Nine."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2068,6 +2100,15 @@
       },
       "act5_z14": {
         "objectives": {
+          "choosing-ceremony": {
+            "text": "Xem Choosing Ceremony rồi nói chuyện với Essie bên quan tài."
+          },
+          "paulius": {
+            "text": "Hạ Paulius, Protector of the Nine rồi nói chuyện với Innocence và xem Transference."
+          },
+          "twilight-doctrine": {
+            "text": "Dùng Twilight Doctrine nếu nhặt được tại đây."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2076,6 +2117,9 @@
       },
       "act5_z15": {
         "objectives": {
+          "nero": {
+            "text": "Hạ Nero, Pontifex of Utopia rồi vào Noble Terraces."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2084,6 +2128,9 @@
       },
       "act5_z16": {
         "objectives": {
+          "sea-gate": {
+            "text": "Đến Sea Gate, nghe Lumerius phát biểu, hạ Magnus rồi mở cổng."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2092,6 +2139,12 @@
       },
       "act5_z17": {
         "objectives": {
+          "lumerius": {
+            "text": "Nói chuyện với The Hooded One, tìm The Beast rồi hạ Lumerius, the Saviour."
+          },
+          "act-six": {
+            "text": "Đến All That Remains để bắt đầu Act 6."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2101,10 +2154,23 @@
     }
   },
   "act6": {
-    "subtitle": "Các hòm tiếp tế Conquerors of Wraeclast trong Act 6.",
+    "subtitle": "Giải cứu những người bị mắc kẹt trong giấc mơ, hạ The Beast và mở Atlas.",
     "areas": {
+      "act6_z0": {
+        "objectives": {
+          "enter-expanse": {
+            "text": "Nói chuyện với The Hooded One rồi vào Corrupted Expanse."
+          }
+        }
+      },
       "act6_z1": {
         "objectives": {
+          "three-dreams": {
+            "text": "Tìm lối đến các giấc mơ của Asala, Doryani và Tavakai."
+          },
+          "open-orianas-dream": {
+            "text": "Sau khi giải cứu cả ba người, quay lại gặp The Hooded One rồi vào Oriana's Dream."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2113,6 +2179,9 @@
       },
       "act6_z2": {
         "objectives": {
+          "rescue-asala": {
+            "text": "Nói chuyện với The Hooded One, hạ Asala, the Divine Sekhema, rồi mở kén và nói chuyện với Asala."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2121,6 +2190,9 @@
       },
       "act6_z3": {
         "objectives": {
+          "rescue-doryani": {
+            "text": "Nói chuyện với The Hooded One, hạ Doryani, the Prodigium, rồi mở kén và nói chuyện với Doryani."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2129,6 +2201,9 @@
       },
       "act6_z4": {
         "objectives": {
+          "rescue-tavakai": {
+            "text": "Nói chuyện với The Hooded One, hạ Tavakai, the Ngakuramakoi, rồi mở kén và nói chuyện với Tavakai."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2137,6 +2212,12 @@
       },
       "act6_z5": {
         "objectives": {
+          "oriana": {
+            "text": "Tìm và lắng nghe Oriana rồi hạ Oriana, the Fractured tại Church of the Fractured."
+          },
+          "domain-entrance": {
+            "text": "Vào Domain of the Beast."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2145,6 +2226,12 @@
       },
       "act6_z6": {
         "objectives": {
+          "domain-essences": {
+            "text": "Thu thập Essence từ các tinh thể dọc đường."
+          },
+          "nexus-entrance": {
+            "text": "Tìm lối vào Nexus of Nightmare."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
@@ -2153,199 +2240,25 @@
       },
       "act6_z7": {
         "objectives": {
+          "the-beast": {
+            "text": "Hạ The Beast."
+          },
+          "optional-strongboxes": {
+            "text": "Mở các Strongbox sau khi hạ The Beast."
+          },
+          "doryani-finale": {
+            "text": "Xem đoạn kết, nói chuyện với Doryani rồi dịch chuyển nhanh đến Ziggurat Refuge."
+          },
           "conquerors-supplies": {
             "text": "Mở hòm tiếp tế Conquerors có lính canh.",
             "note": "Tiếp tế cho các nhiệm vụ của Varric."
           }
         }
-      }
-    }
-  },
-  "interlude1": {
-    "subtitle": "Lộ trình cũ trước phiên bản 1.0.\nNhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
-    "areas": {
-      "interlude1_z0": {
+      },
+      "act6_z8": {
         "objectives": {
-          "s0": {
-            "text": "INTERLUDE là các khu có phần thưởng vĩnh viễn và có thể bỏ lỡ — nên hoàn thành đủ cả 3 trước Maps."
-          },
-          "s1": {
-            "text": "Resistance giảm ngay khi vào Interlude; chỉ zone-in khi đã sẵn sàng chạy."
-          },
-          "s2": {
-            "text": "Tới The Refuge (Ogham) qua The Hooded One → nói The Hooded One."
-          },
-          "s3": {
-            "text": "Vào Scorched Farmlands (Waypoint). Darkness chặn lối ra Blackwood ở phía bắc. Xử lý Stones of Serle trước."
-          },
-          "s4": {
-            "text": "Holten có Altars of Omen, có thể rơi Omens / Dark Omens."
-          },
-          "s5": {
-            "text": "Hạ Isolde & Heldra ở phía đông."
-          },
-          "s6": {
-            "text": "Stones of Serle phía nam → kích hoạt 6 Runed Megaliths để gỡ Darkness."
-          },
-          "s7": {
-            "text": "Soul of the Ferryman nằm ở bến tàu tại Holten.",
-            "note": "Greater Runes, khoảng 2.000 Gold."
-          },
-          "s8": {
-            "text": "Qua Blackwood → tới Holten; Altars of Omen tại đây rơi Omens / Dark Omens."
-          },
-          "s9": {
-            "text": "Tại Holten hạ Godwin & Sigbert.",
-            "note": "Rơi Blacksmith's Whetstone."
-          },
-          "s10": {
-            "text": "Từ Holten có 2 nhánh cần clear: Wolvenhold (Oswin) và Holten Estate (story)."
-          },
-          "s11": {
-            "text": "Clear cả hai nhánh: Wolvenhold (Oswin) và Holten Estate (story)."
-          },
-          "s12": {
-            "text": "Wolvenhold → hạ Oswin, the Dread Warden → dùng Warden's Ledger.",
-            "note": "+2 Skill Points; boss còn có unique + Vaal Orb."
-          },
-          "s13": {
-            "text": "Holten Estate → lên 2 cầu thang qua maze → upper floor → hạ Thane Wulfric & Lady Elswyth."
-          },
-          "s14": {
-            "text": "Hoàn thành Interlude 5.1 → về town."
-          }
-        }
-      }
-    }
-  },
-  "interlude2": {
-    "subtitle": "Lộ trình cũ trước phiên bản 1.0.\nNhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
-    "areas": {
-      "interlude2_z0": {
-        "objectives": {
-          "s0": {
-            "text": "Orbala's 7 Boons có thể đổi lại bất kỳ lúc nào bằng cách quay về pillar."
-          },
-          "s1": {
-            "text": "Đi Khari Crossing qua Hooded One."
-          },
-          "s2": {
-            "text": "Hạ Akthi & Anundr → nói chuyện với Risu. (Đi về góc dưới bên phải.)",
-            "note": "+2 Skill Points."
-          },
-          "s3": {
-            "text": "Navigation: beetle chests/rune drop lên cầu thang phía đông; Wayfinder's Seals chỉ hướng tây tới Pools of Kathal."
-          },
-          "s4": {
-            "text": "Torbek ở Khari Crossing.",
-            "note": "Vũ khí Rare cho người dùng phép được giảm giá."
-          },
-          "s5": {
-            "text": "Đến Pools of Kathal (Waypoint). Tại đây chắc chắn có Expedition và lối vào Sel Khari Sanctuary."
-          },
-          "s6": {
-            "text": "Sel Khari Sanctuary: (Tùy chọn) Two Wishes — đặt Yoon's Barya & Rangeen's Barya để chọn 2 rare jewelry.",
-            "note": "2× Rare Ring/Amulet/Jewel."
-          },
-          "s7": {
-            "text": "Cuối Sel Khari Sanctuary → hạ Elzarah, the Cobra Lord → Asala & Jado xuất hiện."
-          },
-          "s8": {
-            "text": "Vào Skullmaw Stairway trong Molten Shrine, tìm các Seal → kích hoạt Molten One's Gift.",
-            "note": "+5% Maximum Life."
-          },
-          "s9": {
-            "text": "Nếu Molten One's Gift bị bug, tìm đủ seals rồi reset instance. Skullmaw Stairway nằm trong Molten Shrine, phía đông-bắc."
-          },
-          "s10": {
-            "text": "Vào Qimah → dùng Orbala's Pillar → chọn 1 trong 7 Boons; có thể đổi bất cứ lúc nào."
-          },
-          "s11": {
-            "text": "Triệu hồi Jado để mở Qimah Reservoir."
-          },
-          "s12": {
-            "text": "Qimah Reservoir → tìm 2 Sacred Wells.",
-            "note": "Currency: Regal/Exalt/Alchemy."
-          },
-          "s13": {
-            "text": "Bấm vào chiếc bình lớn để triệu hồi Rare Bloodbilge.",
-            "note": "Exalt + Vaal Orb + Skill Gem."
-          },
-          "s14": {
-            "text": "Hạ boss cuối Azmadi, the Faridun Prince → tương tác Grand Barya → Jado / Asala."
-          },
-          "s15": {
-            "text": "Hoàn thành Interlude 5.2 → về town."
-          }
-        }
-      }
-    }
-  },
-  "interlude3": {
-    "subtitle": "Lộ trình cũ trước phiên bản 1.0.\nNhận tất cả Quest trên 3 bản đồ nhỏ. Thứ tự đề xuất là Interlude II (giữa) → Interlude I (trái) → Interlude III (phải). Khu vực giữa dài và khó nhất, nên làm khi quái còn có level thấp.",
-    "areas": {
-      "interlude3_z0": {
-        "objectives": {
-          "s0": {
-            "text": "Mount Kriar có layout/POI khá ổn định; Elder Maddox thường ở hướng 10–11 giờ."
-          },
-          "s1": {
-            "text": "Đi Mount Kriar qua Hooded One → vào Ashen Forest qua The Glade."
-          },
-          "s2": {
-            "text": "Tìm Ancient Monument trong Ashen Forest.",
-            "note": "Skill Gem, level scale theo thứ tự Interlude."
-          },
-          "s3": {
-            "text": "Đến Kriar Village → hạ Lythara, the Wayward Spear.",
-            "note": "+40 Spirit + Spirit Gem (tùy thứ tự) + Gemcrust Skull."
-          },
-          "s4": {
-            "text": "Skill/Spirit gem ở Interlude scale theo thứ tự bạn làm, nên level gem không cố định."
-          },
-          "s5": {
-            "text": "Đi Glacial Tarn → vào Howling Caves → hạ The Abominable Yeti → lấy Icy Tusks."
-          },
-          "s6": {
-            "text": "Trả Icy Tusks cho Hilda.",
-            "note": "Book of Specialization +2 Skill Points."
-          },
-          "s7": {
-            "text": "Quay lại Glacial Tarn → hạ Rakkar, the Frozen Talon phía NW để mở đường Kriar Peaks."
-          },
-          "s8": {
-            "text": "Kriar Peaks → tìm Elder Maddox khoảng hướng 10–11 giờ.",
-            "note": "Nhận 1 Unique Item miễn phí."
-          },
-          "s9": {
-            "text": "Đi Etched Ravine → hạ Stormgore, the Guardian → mở The Cuachic Vault."
-          },
-          "s10": {
-            "text": "Vào The Cuachic Vault; (Tùy chọn) Ancient Treasures: mở Sealed Vaults bằng Small Soul Cores.",
-            "note": "Currency / vật phẩm rơi."
-          },
-          "s11": {
-            "text": "Tới boss cuối Zolin & Zelina → hạ để tiếp tục Fate of the Vaal."
-          },
-          "s12": {
-            "text": "FATE OF THE VAAL: 6 Vaal Beacon nằm rải trong các zone Mount Kriar. Stormgore mở Cuachic Vault; hạ Zolin & Zelina để tiếp tục storyline."
-          },
-          "s13": {
-            "text": "Fate of the Vaal: 6 Vaal Beacons nằm rải trong các zone Mount Kriar; hoàn thành để power Temple."
-          },
-          "s14": {
-            "text": "Sau khi hoàn thành cả 3 Interludes, nói The Hooded One tại Kingsmarch.",
-            "note": "+2 Skill Points."
-          },
-          "s15": {
-            "text": "Hoàn thành sự kiện Early Access."
-          },
-          "s16": {
-            "text": "Mở Endgame Atlas / Maps → bắt đầu map đầu tiên (Lv58–60).",
-            "note": "Bắt đầu Endgame."
-          },
-          "s17": {
-            "text": "Đi Oriath → nói chuyện với The Hooded One → Doryani."
+          "unlock-atlas": {
+            "text": "Nói chuyện với Doryani tại Ziggurat Refuge để bắt đầu Atlas."
           }
         }
       }
