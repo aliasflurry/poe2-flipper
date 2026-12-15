@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "updated": "2026-12-11",
-  "source": "https://pathofbuild.io.vn/leveling/ (Acts 1–4 base); https://poe2db.tw/us/Version_1.0.0 and https://pathofexile.gg/campaign/ (1.0 audit)",
+  "updated": "2026-12-12",
+  "source": "https://pathofbuild.io.vn/leveling/ (Acts 1–4 base); https://poe2db.tw/us/Version_1.0.0 and https://pathofexile.gg/campaign/ (1.0 audit); https://mobalytics.gg/poe-2/guides/league-mechanic-campaign-reward-cheat-sheet (0.5.5 first-clear loot); https://raiddex.com/en/path-of-exile-2/guides/passive-points-from-quests (1.0 passive points)",
   "acts": [
     {
       "id": "act1",
@@ -95,7 +95,7 @@
             },
             {
               "id": "s3",
-              "text": "Defeat Beira of the Rotten Pack in the north.",
+              "text": "Defeat Beira of the Rotten Pack and use the Head of the Winter Wolf.",
               "boss": true,
               "rewards": [
                 {
@@ -149,6 +149,12 @@
             {
               "id": "s8",
               "text": "Enter The Grelwood."
+            },
+            {
+              "id": "previous-league-loot",
+              "text": "Orb of Transmutation was a 0.5.5 first-clear reward (unconfirmed in 1.0).",
+              "kind": "note",
+              "noteStyle": "info"
             }
           ]
         },
@@ -215,7 +221,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded supply cache and return to Varric in Clearfell Encampment.",
               "optional": true,
-              "note": "Supplies for the Forest Outpost battle."
+              "note": "Supplies for the Forest Outpost battle. Orb of Transmutation was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -253,7 +259,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 2 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -319,7 +325,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 3 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -402,7 +408,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Regal Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             },
             {
               "id": "conquerors-knights-sword",
@@ -431,11 +437,11 @@
             },
             {
               "id": "s6",
-              "text": "Defeat The Crowbell.",
+              "text": "Defeat the Crowbell and use the Book of Specialisation it drops.",
               "boss": true,
               "rewards": [
                 {
-                  "text": "Skill Points",
+                  "text": "+2 Weapon Set Passive Skill Points",
                   "type": "points"
                 }
               ],
@@ -471,7 +477,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -495,7 +501,7 @@
             },
             {
               "id": "s3",
-              "text": "Big Ritual Altar → defeat The King in the Mists.",
+              "text": "Activate the large Ritual Altar, defeat the King in the Mists, then use the Gembloom Skull.",
               "boss": true,
               "rewards": [
                 {
@@ -525,7 +531,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Uncut Support Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -567,7 +573,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 4 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -638,7 +644,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Artificer's Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -672,7 +678,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 5 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -682,7 +688,7 @@
           "objectives": [
             {
               "id": "s0",
-              "text": "Defeat Candlemass on floor 1.",
+              "text": "Defeat Candlemass on the first floor and use Candlemass' Essence.",
               "boss": true,
               "rewards": [
                 {
@@ -717,7 +723,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Orb of Alchemy was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -748,7 +754,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Amulet was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -760,7 +766,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Lesser Rune was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             },
             {
               "id": "conquerors-forged-in-blood",
@@ -783,7 +789,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Orb of Augmentation was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         }
@@ -830,7 +836,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -905,7 +911,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 5 Uncut Spirit Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -947,7 +953,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 2 Uncut Support Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1007,7 +1013,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Artificer's Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1049,7 +1055,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1118,7 +1124,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Regal Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1160,7 +1166,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1212,7 +1218,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Gemcutter's Prism was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1241,7 +1247,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Orb of Alchemy was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1275,7 +1281,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Lesser Jeweller's Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1319,7 +1325,17 @@
             {
               "id": "s1",
               "text": "Find Medallion / Relic Altar, set both relics.",
-              "note": "+1 Charm Slot + select 30% increased Charm Charges gained OR 30% increased Charm Effect Duration; can be changed later."
+              "note": "+1 Charm Slot + select 30% increased Charm Charges gained OR 30% increased Charm Effect Duration; can be changed later.",
+              "rewards": [
+                {
+                  "text": "+1 Charm Slot",
+                  "type": "permanent"
+                },
+                {
+                  "text": "Charm Bonus",
+                  "type": "choice"
+                }
+              ]
             },
             {
               "id": "s2",
@@ -1341,7 +1357,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Unique item was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1366,7 +1382,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Chance Shard was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1412,7 +1428,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Lesser Rune was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1488,7 +1504,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Gemcutter's Prism was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1516,7 +1532,7 @@
               "text": "Defeat Rattlecage, the Earthbreaker and use the Altar of Ascendancy.",
               "rewards": [
                 {
-                  "text": "First Ascendancy",
+                  "text": "+2 Ascendancy Points",
                   "type": "ascendancy"
                 },
                 {
@@ -1663,7 +1679,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 3 Uncut Support Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1682,9 +1698,9 @@
             },
             {
               "id": "s2",
-              "text": "Servi's PERMANENT SELECTION, irreversible: +25% Stun Threshold (popular) / +30% Elemental Ailment Threshold / +25% Mana Regeneration.",
+              "text": "You can review campaign bonuses and change eligible choices on the Passive Skill screen.",
               "kind": "note",
-              "noteStyle": "warning"
+              "noteStyle": "tip"
             },
             {
               "id": "s3",
@@ -1734,11 +1750,11 @@
             },
             {
               "id": "s7",
-              "text": "Defeat Mighty Silverfist.",
+              "text": "Defeat Mighty Silverfist and use the Book of Specialisation it drops.",
               "boss": true,
               "rewards": [
                 {
-                  "text": "Skill Points",
+                  "text": "+2 Weapon Set Passive Skill Points",
                   "type": "points"
                 }
               ],
@@ -1769,7 +1785,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Orb of Alchemy was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1806,7 +1822,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Magic Ring was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1817,11 +1833,18 @@
             {
               "id": "s0",
               "text": "Give Orok Poison to Servi.",
-              "note": "PERMANENT, irreversible selection."
+              "note": "The Venom Draught is a permanent character bonus."
             },
             {
               "id": "s1",
-              "text": "Select one: +25% Stun Threshold / +30% Elemental Ailment Threshold / +25% Mana Regeneration."
+              "text": "Choose and drink a Venom Draught.",
+              "note": "Choose 25% increased Stun Threshold, 30% increased Elemental Ailment Threshold, or 25% increased Mana Regeneration Rate.",
+              "rewards": [
+                {
+                  "text": "Venom Draught",
+                  "type": "choice"
+                }
+              ]
             },
             {
               "id": "s2",
@@ -1870,7 +1893,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1904,13 +1927,7 @@
             {
               "id": "s5",
               "text": "Unlock the Temple of Chaos waypoint.",
-              "waypoint": true,
-              "rewards": [
-                {
-                  "text": "Ascendancy",
-                  "type": "ascendancy"
-                }
-              ]
+              "waypoint": true
             },
             {
               "id": "s6",
@@ -1918,8 +1935,8 @@
               "boss": true,
               "rewards": [
                 {
-                  "text": "Inscribed Ultimatum of Chimeral (Ascendancy quest)",
-                  "type": "ascendancy"
+                  "text": "Chimeral Inscribed Ultimatum",
+                  "type": "item"
                 }
               ]
             },
@@ -1931,7 +1948,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 9 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -1953,7 +1970,7 @@
               "text": "Finish the Trial of Chaos and use the Altar of Ascendancy.",
               "rewards": [
                 {
-                  "text": "Ascendancy",
+                  "text": "+2 Ascendancy Points",
                   "type": "ascendancy"
                 }
               ],
@@ -2007,7 +2024,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Artificer's Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2058,7 +2075,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2116,7 +2133,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 10 Uncut Spirit Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2126,19 +2143,9 @@
           "objectives": [
             {
               "id": "s3",
-              "text": "Flameskin rituals / Ignagduk's Harvest.",
+              "text": "Activate the Flameskin Ritual before fighting Ignagduk.",
               "optional": true,
-              "rewards": [
-                {
-                  "text": "+25% Fire Resistance",
-                  "type": "permanent"
-                },
-                {
-                  "text": "Increased Item Rarity",
-                  "type": "permanent"
-                }
-              ],
-              "note": "Fire Res + Rarity."
+              "note": "Ignagduk's Harvest is a temporary buff."
             },
             {
               "id": "s4",
@@ -2176,7 +2183,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Rune was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2224,7 +2231,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 3 Uncut Support Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2275,7 +2282,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Unique item was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2314,7 +2321,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Vaal Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2356,7 +2363,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 11 Uncut Spirit Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2418,7 +2425,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Random Jewel (chance of a Time-Lost Jewel) was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2445,7 +2452,7 @@
               "text": "Place the Sacrificial Heart → stab it with the Dagger.",
               "rewards": [
                 {
-                  "text": "Skill Points",
+                  "text": "+2 Weapon Set Passive Skill Points",
                   "type": "points"
                 }
               ],
@@ -2459,7 +2466,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 11 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2486,7 +2493,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Vaal Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2632,7 +2639,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Artificer's Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2663,7 +2670,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Magic Charm was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2715,7 +2722,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 4 Uncut Support Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2753,7 +2760,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2779,7 +2786,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Rune was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2843,7 +2850,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Gemcutter's Prism was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2880,7 +2887,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 4 Uncut Support Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2905,7 +2912,13 @@
             {
               "id": "s3",
               "text": "Silent Hall altar → Pay Respects → speak to Navali.",
-              "note": "+5% Maximum Mana."
+              "note": "+5% Maximum Mana.",
+              "rewards": [
+                {
+                  "text": "5% increased Maximum Mana",
+                  "type": "permanent"
+                }
+              ]
             },
             {
               "id": "s4",
@@ -2921,7 +2934,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Chaos Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -2938,7 +2951,13 @@
             {
               "id": "s1",
               "text": "Complete Tawhoa's, Tasalio's and Ngamahu's tests and use one tattoo from each.",
-              "note": "Tawhoa: +5% Lightning Resistance or +5 Dexterity. Tasalio: +5% Cold Resistance or +5 Intelligence. Ngamahu: +5% Fire Resistance or +5 Strength."
+              "note": "Tawhoa: +5% Lightning Resistance or +5 Dexterity. Tasalio: +5% Cold Resistance or +5 Intelligence. Ngamahu: +5% Fire Resistance or +5 Strength.",
+              "rewards": [
+                {
+                  "text": "Three Ancestral Tattoo Choices",
+                  "type": "choice"
+                }
+              ]
             },
             {
               "id": "s2",
@@ -3013,7 +3032,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Exalted Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -3071,7 +3090,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Orb of Alchemy was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -3144,7 +3163,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 12 Uncut Skill Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -3171,7 +3190,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Rare Amulet was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -3200,7 +3219,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Greater Jeweller's Orb was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         },
@@ -3228,7 +3247,7 @@
               "id": "conquerors-supplies",
               "text": "Loot the guarded Conquerors supply cache.",
               "optional": true,
-              "note": "Supplies for Varric's missions."
+              "note": "Supplies for Varric's missions. Level 12 Uncut Spirit Gem was a 0.5.5 first-clear reward (unconfirmed in 1.0)."
             }
           ]
         }
@@ -3271,32 +3290,7 @@
             },
             {
               "id": "restoring-the-supply",
-              "text": "Speak to Elwynian about the well to start Restoring the Supply.",
-              "optional": true
-            },
-            {
-              "id": "conquerors-enslavement-quarry",
-              "text": "Complete Enslavement Quarry with Varric.",
-              "optional": true,
-              "note": "Quarry Key opens the treasury."
-            },
-            {
-              "id": "conquerors-twilight-watchtower",
-              "text": "Complete Twilight Watchtower with Varric.",
-              "optional": true,
-              "note": "Watchtower Key opens the treasury."
-            },
-            {
-              "id": "conquerors-garrisoned-estate",
-              "text": "Complete Garrisoned Estate with Varric.",
-              "optional": true,
-              "note": "Estate Key opens the treasury."
-            },
-            {
-              "id": "conquerors-heretical-temple",
-              "text": "Complete Heretical Temple with Varric.",
-              "optional": true,
-              "note": "Temple Key opens the treasury. Counts toward The General."
+              "text": "Speak to Elwynian about the well to start Restoring the Supply."
             }
           ],
           "type": "town"
@@ -3305,12 +3299,6 @@
           "id": "act5_z2",
           "name": "Slums of Theopolis",
           "objectives": [
-            {
-              "id": "ursea",
-              "text": "Defeat Ursea, Matron of the Slumborn.",
-              "boss": true,
-              "optional": true
-            },
             {
               "id": "enter-cisterns",
               "text": "Find the entrance to the Cisterns."
@@ -3334,13 +3322,11 @@
             },
             {
               "id": "restore-waterwheel",
-              "text": "Destroy the Roach Nests blocking the Waterwheel.",
-              "optional": true
+              "text": "Destroy the Roach Nests blocking the Waterwheel."
             },
             {
               "id": "mysterious-vial",
               "text": "Return to Elwynian in the Hideaway and drink the Mysterious Vial.",
-              "optional": true,
               "rewards": [
                 {
                   "text": "5% increased Maximum Life",
@@ -3367,8 +3353,7 @@
             },
             {
               "id": "dear-veronica",
-              "text": "Summon Cedrus to start Dear Veronica and find the entrance to the Grand Arena.",
-              "optional": true
+              "text": "Summon Cedrus to start Dear Veronica and find the entrance to the Grand Arena."
             },
             {
               "id": "conquerors-supplies",
@@ -3386,12 +3371,11 @@
               "id": "thrax",
               "text": "Defeat Thrax, Cyclops of Trarthus and pick up Veronica.",
               "boss": true,
-              "optional": true
+              "note": "Required for Dear Veronica's passive point reward."
             },
             {
               "id": "veronica-hand-in",
               "text": "Bring Veronica to Cedrus and Elwynian in the Hideaway and use the Book of Specialisation.",
-              "optional": true,
               "rewards": [
                 {
                   "text": "+2 Weapon Set Passive Skill Points",
@@ -3411,12 +3395,6 @@
           "id": "act5_z6",
           "name": "Eternal Pantheon",
           "objectives": [
-            {
-              "id": "phanos",
-              "text": "Defeat Phanos, Last Disciple of Auria in the neglected temple.",
-              "boss": true,
-              "optional": true
-            },
             {
               "id": "temple-of-innocence",
               "text": "Find the Temple of Innocence, summon Cedrus and the Hooded One, then speak to Innocence."
@@ -3440,8 +3418,7 @@
             },
             {
               "id": "crypt-entrance",
-              "text": "Find the entrance to the Blighted Crypt for The Blighted.",
-              "optional": true
+              "text": "Find the entrance to the Blighted Crypt for The Blighted."
             },
             {
               "id": "conquerors-supplies",
@@ -3459,12 +3436,11 @@
               "id": "heart-of-the-blight",
               "text": "Summon Elwynian, destroy the Heart of the Blight and defeat the Blighted Revulsion.",
               "boss": true,
-              "optional": true
+              "note": "Required for the Gemcrust Skull's +40 Spirit."
             },
             {
               "id": "gemcrust-skull",
               "text": "Pick up and use the Gemcrust Skull.",
-              "optional": true,
               "rewards": [
                 {
                   "text": "+40 Spirit",
@@ -3496,12 +3472,6 @@
           "name": "Gardens of Cecilia",
           "objectives": [
             {
-              "id": "anatolia",
-              "text": "Find and defeat Anatolia, the Dawn Artist.",
-              "boss": true,
-              "optional": true
-            },
-            {
               "id": "enter-fallen-estates",
               "text": "Cross the gardens to the Fallen Estates."
             },
@@ -3523,8 +3493,7 @@
             },
             {
               "id": "den-of-pleasure-entrance",
-              "text": "Find the side entrance to the Den of Pleasure.",
-              "optional": true
+              "text": "Find the side entrance to the Den of Pleasure."
             },
             {
               "id": "conquerors-supplies",
@@ -3542,7 +3511,6 @@
               "id": "armando",
               "text": "Defeat Armando, the Showman in the Theater of Flesh and use the Book of Specialisation.",
               "boss": true,
-              "optional": true,
               "rewards": [
                 {
                   "text": "+2 Weapon Set Passive Skill Points",
@@ -3792,7 +3760,7 @@
           "objectives": [
             {
               "id": "oriana",
-              "text": "Find and listen to Oriana, then defeat Oriana, the Fractured in the Church of the Fractured.",
+              "text": "Defeat Oriana, the Fractured in the Church of the Fractured and use her Book of Specialisation.",
               "boss": true,
               "rewards": [
                 {
@@ -3866,13 +3834,18 @@
           "objectives": [
             {
               "id": "unlock-atlas",
-              "text": "Speak to Doryani in the Ziggurat Refuge to begin the Atlas.",
+              "text": "Speak to Doryani in the Ziggurat Refuge and use the Book of Specialisation from Legacy of the Precursors.",
               "rewards": [
+                {
+                  "text": "+2 Weapon Set Passive Skill Points",
+                  "type": "points"
+                },
                 {
                   "text": "Atlas",
                   "type": "unlocks"
                 }
-              ]
+              ],
+              "note": "Take a Waystone from Doryani to open your first map."
             }
           ],
           "type": "town"

@@ -11,7 +11,7 @@ const HISTORY_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const HISTORY_GAP_MS = 2.5 * 60 * 60 * 1000;
 const GAMES = [
   { directory: "poe_data", realm: "pc", league: "Covens" },
-  { directory: "poe2_data", realm: "poe2", league: "Forbidden Rites" }
+  { directory: "poe2_data", realm: "poe2", league: "Conquerors of Wraeclast" }
 ];
 
 function sourceUrl(realm) {
