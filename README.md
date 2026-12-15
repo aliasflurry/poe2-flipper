@@ -48,7 +48,7 @@ No build step is required.
 
 The exchange path finder is fully static, so no build step is required.
 
-The official Currency Exchange feed publishes completed hourly digests and cannot be fetched directly by this browser app. `.github/workflows/update-snapshot.yml` reads the PoE1 `Covens` and PoE2 `Forbidden Rites` markets each hour, converts them into app snapshots, and commits them to the `snapshots` branch. `main` keeps the app source clean, while generated history lives separately. Price history is sampled every 3 hours and retains the last 7 days. The file also stores a `totalDifferences` map (`from>to` → sum of absolute consecutive rate changes) over that window, which Price trends uses for sorting.
+The official Currency Exchange feed publishes completed hourly digests and cannot be fetched directly by this browser app. `.github/workflows/update-snapshot.yml` reads the PoE1 `Covens` and PoE2 `Conquerors of Wraeclast` markets each hour, converts them into app snapshots, and commits them to the `snapshots` branch. `main` keeps the app source clean, while generated history lives separately. Price history is sampled every 3 hours and retains the last 7 days. The file also stores a `totalDifferences` map (`from>to` → sum of absolute consecutive rate changes) over that window, which Price trends uses for sorting.
 
 ## Stash lookup proxy
 

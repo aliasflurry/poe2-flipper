@@ -120,6 +120,6 @@ async function main(game) {
   }
 }
 
-for (const game of [{ id: "poe", league: "Covens" }, { id: "poe2", league: "Forbidden Rites" }]) {
+for (const game of [{ id: "poe", league: "Covens" }, { id: "poe2", league: "Conquerors of Wraeclast" }]) {
   await main(game);
 }

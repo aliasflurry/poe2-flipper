@@ -10,7 +10,7 @@ const GAME_CONFIGS = {
     goldCostsUrl: "data/poe2_data/gold-costs.json",
     itemCatalogUrl: "data/poe2_data/item-catalog.json",
     source: "https://web.poecdn.com/api/currency-exchange/poe2",
-    league: "Forbidden Rites"
+    league: "Conquerors of Wraeclast"
   },
   poe: {
     label: "Path of Exile",
